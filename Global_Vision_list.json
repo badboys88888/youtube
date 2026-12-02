@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-02 15:15:59",
-  "count": 58,
+  "update_time": "2026-12-02 15:43:52",
+  "count": 64,
   "data": [
     {
       "name": "凤凰资讯",
@@ -291,6 +291,18 @@
       "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o"
     },
     {
+      "name": "CCTV4美洲",
+      "title": "【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW",
+      "group": "综合",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/fMbq8IaIDxk/hqdefault.jpg",
+      "author": "LIVE NOW",
+      "desc": "",
+      "id": "fMbq8IaIDxk",
+      "logo": "https://i.ytimg.com/vi/fMbq8IaIDxk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=fMbq8IaIDxk"
+    },
+    {
       "name": "新唐人亞太台",
       "title": "【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026",
       "group": "综合",
@@ -301,6 +313,30 @@
       "id": "IhMETQF5zd4",
       "logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IhMETQF5zd4"
+    },
+    {
+      "name": "大愛電視HD",
+      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)",
+      "group": "综合",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
+      "author": "大愛電視 Tzu Chi DaAiVideo",
+      "desc": "",
+      "id": "pM-1ytfQhos",
+      "logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pM-1ytfQhos"
+    },
+    {
+      "name": "大愛電視HD",
+      "title": "大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)",
+      "group": "综合",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
+      "author": "大愛電視 Tzu Chi DaAiVideo",
+      "desc": "",
+      "id": "QDxRJP-wfeI",
+      "logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QDxRJP-wfeI"
     },
     {
       "name": "skynews",
@@ -603,6 +639,18 @@
       "url": "https://www.youtube.com/watch?v=vfszY1JYbMc"
     },
     {
+      "name": "NDTV 24x7",
+      "title": "BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/tBcPXpg3Tbg/hqdefault.jpg",
+      "author": "NDTV",
+      "desc": "",
+      "id": "tBcPXpg3Tbg",
+      "logo": "https://i.ytimg.com/vi/tBcPXpg3Tbg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tBcPXpg3Tbg"
+    },
+    {
       "name": "半島阿拉伯語台",
       "title": "قناة الجزيرة - البث الحي",
       "group": "国际新闻",
@@ -651,6 +699,18 @@
       "url": "https://www.youtube.com/watch?v=ppgTP8xQQsM"
     },
     {
+      "name": "CBC News",
+      "title": "LIVE: Latest breaking news and analysis for December 2 | CBC News Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
+      "author": "CBC News",
+      "desc": "",
+      "id": "5vfaDsMhCF4",
+      "logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5vfaDsMhCF4"
+    },
+    {
       "name": "연합뉴스TV",
       "title": "[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)",
       "group": "日韩新闻",
@@ -697,6 +757,18 @@
       "id": "q9bM12ucTIY",
       "logo": "https://i.ytimg.com/vi/q9bM12ucTIY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=q9bM12ucTIY"
+    },
+    {
+      "name": "Claude FM",
+      "title": "Claude FM 🎵 music for thinking and building",
+      "group": "音乐",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/tRsQsTMvPNg/hqdefault.jpg",
+      "author": "Claude",
+      "desc": "",
+      "id": "tRsQsTMvPNg",
+      "logo": "https://i.ytimg.com/vi/tRsQsTMvPNg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tRsQsTMvPNg"
     }
   ]
 }

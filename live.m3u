@@ -47,8 +47,14 @@ http://www.diffn.xyz:28000/live/LJgXwC-AKu8/index.m3u8
 http://www.diffn.xyz:28000/live/eA6Aczd3FZM/index.m3u8
 #EXTINF:-1 tvg-id="鏡新聞 線上看 24小時 新聞直播｜mnews Taiwan News 24H Live｜台湾のニュース24時間オンライン放送" group-title="新闻",鏡新聞 線上看 24小時 新聞直播｜mnews Taiwan News 24H Live｜台湾のニュース24時間オンライン放送
 http://www.diffn.xyz:28000/live/5n0y6b0Q25o/index.m3u8
+#EXTINF:-1 tvg-id="【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW" group-title="综合",【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW
+http://www.diffn.xyz:28000/live/fMbq8IaIDxk/index.m3u8
 #EXTINF:-1 tvg-id="【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026" group-title="综合",【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026
 http://www.diffn.xyz:28000/live/IhMETQF5zd4/index.m3u8
+#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)
+http://www.diffn.xyz:28000/live/pM-1ytfQhos/index.m3u8
+#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)
+http://www.diffn.xyz:28000/live/QDxRJP-wfeI/index.m3u8
 #EXTINF:-1 tvg-id="Watch Sky News live" group-title="国际新闻",Watch Sky News live
 http://www.diffn.xyz:28000/live/53SxFKpbKDE/index.m3u8
 #EXTINF:-1 tvg-id="🔴 Al Jazeera English | Live" group-title="国际新闻",🔴 Al Jazeera English | Live
@@ -99,6 +105,8 @@ http://www.diffn.xyz:28000/live/IimtbuqYIE8/index.m3u8
 http://www.diffn.xyz:28000/live/X-7LAkvfA5s/index.m3u8
 #EXTINF:-1 tvg-id="WION LIVE News | World Latest English News | International News | Top English News | Live" group-title="国际新闻",WION LIVE News | World Latest English News | International News | Top English News | Live
 http://www.diffn.xyz:28000/live/vfszY1JYbMc/index.m3u8
+#EXTINF:-1 tvg-id="BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE" group-title="国际新闻",BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE
+http://www.diffn.xyz:28000/live/tBcPXpg3Tbg/index.m3u8
 #EXTINF:-1 tvg-id="قناة الجزيرة - البث الحي" group-title="国际新闻",قناة الجزيرة - البث الحي
 http://www.diffn.xyz:28000/live/FelGGahCbS8/index.m3u8
 #EXTINF:-1 tvg-id="قناة الجزيرة مباشر - البث الحي" group-title="国际新闻",قناة الجزيرة مباشر - البث الحي
@@ -107,6 +115,8 @@ http://www.diffn.xyz:28000/live/N8xxOD0nT1Y/index.m3u8
 http://www.diffn.xyz:28000/live/bNyUyrR0PHo/index.m3u8
 #EXTINF:-1 tvg-id="البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live" group-title="国际新闻",البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live
 http://www.diffn.xyz:28000/live/ppgTP8xQQsM/index.m3u8
+#EXTINF:-1 tvg-id="LIVE: Latest breaking news and analysis for December 2 | CBC News Live" group-title="国际新闻",LIVE: Latest breaking news and analysis for December 2 | CBC News Live
+http://www.diffn.xyz:28000/live/5vfaDsMhCF4/index.m3u8
 #EXTINF:-1 tvg-id="[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)" group-title="日韩新闻",[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)
 http://www.diffn.xyz:28000/live/6QZ_qc75ihU/index.m3u8
 #EXTINF:-1 tvg-id="KBS KOREA On-Air" group-title="日韩新闻",KBS KOREA On-Air
@@ -115,3 +125,5 @@ http://www.diffn.xyz:28000/live/OxQQsIvJTTU/index.m3u8
 http://www.diffn.xyz:28000/live/aZyD6EPl6KU/index.m3u8
 #EXTINF:-1 tvg-id="[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스" group-title="日韩新闻",[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스
 http://www.diffn.xyz:28000/live/q9bM12ucTIY/index.m3u8
+#EXTINF:-1 tvg-id="Claude FM 🎵 music for thinking and building" group-title="音乐",Claude FM 🎵 music for thinking and building
+http://www.diffn.xyz:28000/live/tRsQsTMvPNg/index.m3u8
