@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-02 14:05:01",
-  "count": 29,
+  "update_time": "2026-12-02 14:45:06",
+  "count": 59,
   "data": [
     {
       "name": "凤凰资讯",
@@ -159,6 +159,18 @@
       "url": "https://www.youtube.com/watch?v=hg4nYb3jE9A"
     },
     {
+      "name": "台視新聞台",
+      "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브",
+      "group": "新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/9iRAqBMakXY/hqdefault.jpg",
+      "author": "台視新聞 TTV NEWS",
+      "desc": "",
+      "id": "9iRAqBMakXY",
+      "logo": "https://i.ytimg.com/vi/9iRAqBMakXY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9iRAqBMakXY"
+    },
+    {
       "name": "華視新聞資訊HD",
       "title": "#LIVE: 華視新聞直播 CH52 | Taiwan CTS News | 台湾のニュースを24時間配信 | 대만 24시간 뉴스채널 | 24小時 線上看 LIVE新聞【On Air】",
       "group": "新闻",
@@ -205,6 +217,18 @@
       "id": "hg4nYb3jE9A",
       "logo": "https://i.ytimg.com/vi/hg4nYb3jE9A/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hg4nYb3jE9A"
+    },
+    {
+      "name": "三立新聞台",
+      "title": "🔴【LIVE】全台灣地震即時監測 ｜台湾地震速報｜ Taiwan Earthquake News",
+      "group": "新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/0pSsOaSxWhE/hqdefault.jpg",
+      "author": "三立新聞LIVE",
+      "desc": "",
+      "id": "0pSsOaSxWhE",
+      "logo": "https://i.ytimg.com/vi/0pSsOaSxWhE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0pSsOaSxWhE"
     },
     {
       "name": "三立新聞台",
@@ -267,6 +291,54 @@
       "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o"
     },
     {
+      "name": "新唐人亞太台",
+      "title": "【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026",
+      "group": "综合",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
+      "author": "新唐人電視台",
+      "desc": "",
+      "id": "IhMETQF5zd4",
+      "logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IhMETQF5zd4"
+    },
+    {
+      "name": "skynews",
+      "title": "Watch Sky News live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg",
+      "author": "Sky News",
+      "desc": "",
+      "id": "53SxFKpbKDE",
+      "logo": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=53SxFKpbKDE"
+    },
+    {
+      "name": "半島國際新聞台",
+      "title": "🔴 Al Jazeera English | Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg",
+      "author": "Al Jazeera English",
+      "desc": "",
+      "id": "gCNeDWCI0vo",
+      "logo": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo"
+    },
+    {
+      "name": "EURONEWS",
+      "title": "Euronews English Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg",
+      "author": "euronews",
+      "desc": "",
+      "id": "pykpO5kQJ98",
+      "logo": "https://i.ytimg.com/vi/pykpO5kQJ98/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
+    },
+    {
       "name": "FRANCE24(ENGLISH)",
       "title": "FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24",
       "group": "国际新闻",
@@ -291,6 +363,126 @@
       "url": "https://www.youtube.com/watch?v=-PWMxjBgr0k"
     },
     {
+      "name": "CNN TÜRK",
+      "title": "CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg",
+      "author": "CNN TÜRK",
+      "desc": "",
+      "id": "6N8_r2uwLEc",
+      "logo": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6N8_r2uwLEc"
+    },
+    {
+      "name": "Habertürk TV Canlı Yayın ᴴᴰ",
+      "title": "CANLI SONDAKİKA -  Habertürk TV Canlı TV İzle ᴴᴰ",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/CPXn_5nTtao/hqdefault.jpg",
+      "author": "Habertürk TV",
+      "desc": "",
+      "id": "CPXn_5nTtao",
+      "logo": "https://i.ytimg.com/vi/CPXn_5nTtao/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPXn_5nTtao"
+    },
+    {
+      "name": "Habertürk TV Canlı Yayın ᴴᴰ",
+      "title": "Habertürk Canlı Yayın | Canlı Haber – Son Dakika Haberleri | Canlı TV İzle",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg",
+      "author": "Habertürk TV",
+      "desc": "",
+      "id": "RNVNlJSUFoE",
+      "logo": "https://i.ytimg.com/vi/RNVNlJSUFoE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RNVNlJSUFoE"
+    },
+    {
+      "name": "Show TV Canlı Yayın ᴴᴰ",
+      "title": "Show TV Canlı Yayın ᴴᴰ",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/WxeHEn5N1vk/hqdefault.jpg",
+      "author": "Show TV",
+      "desc": "",
+      "id": "WxeHEn5N1vk",
+      "logo": "https://i.ytimg.com/vi/WxeHEn5N1vk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WxeHEn5N1vk"
+    },
+    {
+      "name": "Show TV Canlı Yayın ᴴᴰ",
+      "title": "Show Türk Canlı Yayın",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/cbgKyiqOljQ/hqdefault.jpg",
+      "author": "Show TV",
+      "desc": "",
+      "id": "cbgKyiqOljQ",
+      "logo": "https://i.ytimg.com/vi/cbgKyiqOljQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cbgKyiqOljQ"
+    },
+    {
+      "name": "Show TV Canlı Yayın ᴴᴰ",
+      "title": "Show MAX Canlı Yayın",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/Y3vGHFrsqrs/hqdefault.jpg",
+      "author": "Show TV",
+      "desc": "",
+      "id": "Y3vGHFrsqrs",
+      "logo": "https://i.ytimg.com/vi/Y3vGHFrsqrs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Y3vGHFrsqrs"
+    },
+    {
+      "name": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+      "title": "SÖZCÜ TV Canlı Yayını ᴴᴰ",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault.jpg",
+      "author": "SÖZCÜ Televizyonu",
+      "desc": "",
+      "id": "ztmY_cCtUl0",
+      "logo": "https://i.ytimg.com/vi/ztmY_cCtUl0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ztmY_cCtUl0"
+    },
+    {
+      "name": "DW德國之聲",
+      "title": "DW News livestream | Headline news from around the world",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg",
+      "author": "DW News",
+      "desc": "",
+      "id": "LuKwFajn37U",
+      "logo": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
+    },
+    {
+      "name": "BLOOMBERGORIGINALS",
+      "title": "Bloomberg Originals LIVE | News, Documentaries & More",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/OlUMDZchivQ/hqdefault.jpg",
+      "author": "Bloomberg Originals",
+      "desc": "",
+      "id": "OlUMDZchivQ",
+      "logo": "https://i.ytimg.com/vi/OlUMDZchivQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OlUMDZchivQ"
+    },
+    {
+      "name": "Bloomberg Business News",
+      "title": "Bloomberg Business News Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg",
+      "author": "Bloomberg Television",
+      "desc": "",
+      "id": "QB5BNdBFujE",
+      "logo": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
+    },
+    {
       "name": "CBS News",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
       "group": "国际新闻",
@@ -301,6 +493,54 @@
       "id": "nOGXnVL1Y_w",
       "logo": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=nOGXnVL1Y_w"
+    },
+    {
+      "name": "TRT World",
+      "title": "LIVE: Watch TRT World",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg",
+      "author": "TRT World",
+      "desc": "",
+      "id": "inJSphFFhaw",
+      "logo": "https://i.ytimg.com/vi/inJSphFFhaw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=inJSphFFhaw"
+    },
+    {
+      "name": "联合国",
+      "title": "United Nations - LIVE",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/vYRfQo6JMxc/hqdefault.jpg",
+      "author": "United Nations",
+      "desc": "",
+      "id": "vYRfQo6JMxc",
+      "logo": "https://i.ytimg.com/vi/vYRfQo6JMxc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vYRfQo6JMxc"
+    },
+    {
+      "name": "DW News",
+      "title": "DW News livestream | Headline news from around the world",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg",
+      "author": "DW News",
+      "desc": "",
+      "id": "LuKwFajn37U",
+      "logo": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
+    },
+    {
+      "name": "ABC News",
+      "title": "LIVE: ABC News Live - Wednesday, December 2",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
+      "author": "ABC News",
+      "desc": "",
+      "id": "YhjgOZJg9G4",
+      "logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YhjgOZJg9G4"
     },
     {
       "name": "ABC News",
@@ -315,6 +555,114 @@
       "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8"
     },
     {
+      "name": "BBC News",
+      "title": "Watch BBC News",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg",
+      "author": "BBC News",
+      "desc": "",
+      "id": "-NabWfv-VdA",
+      "logo": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-NabWfv-VdA"
+    },
+    {
+      "name": "NHK WORLD-JAPAN",
+      "title": "LIVE: NHK WORLD-JAPAN News",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/IimtbuqYIE8/hqdefault.jpg",
+      "author": "NHK WORLD-JAPAN",
+      "desc": "",
+      "id": "IimtbuqYIE8",
+      "logo": "https://i.ytimg.com/vi/IimtbuqYIE8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IimtbuqYIE8"
+    },
+    {
+      "name": "WION",
+      "title": "WION LIVE News | Latest News Updates From Across The World | English News | Top International News",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/X-7LAkvfA5s/hqdefault.jpg",
+      "author": "WION",
+      "desc": "",
+      "id": "X-7LAkvfA5s",
+      "logo": "https://i.ytimg.com/vi/X-7LAkvfA5s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X-7LAkvfA5s"
+    },
+    {
+      "name": "WION",
+      "title": "WION LIVE News | World Latest English News | International News | Top English News | Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg",
+      "author": "WION",
+      "desc": "",
+      "id": "vfszY1JYbMc",
+      "logo": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vfszY1JYbMc"
+    },
+    {
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة - البث الحي",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/FelGGahCbS8/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
+      "desc": "",
+      "id": "FelGGahCbS8",
+      "logo": "https://i.ytimg.com/vi/FelGGahCbS8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FelGGahCbS8"
+    },
+    {
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة مباشر - البث الحي",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/N8xxOD0nT1Y/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
+      "desc": "",
+      "id": "N8xxOD0nT1Y",
+      "logo": "https://i.ytimg.com/vi/N8xxOD0nT1Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=N8xxOD0nT1Y"
+    },
+    {
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة الآن - البث الحي",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
+      "desc": "",
+      "id": "bNyUyrR0PHo",
+      "logo": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bNyUyrR0PHo"
+    },
+    {
+      "name": "Sky News Arabia",
+      "title": "البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg",
+      "author": "سكاي نيوز عربية",
+      "desc": "",
+      "id": "ppgTP8xQQsM",
+      "logo": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ppgTP8xQQsM"
+    },
+    {
+      "name": "CBC News",
+      "title": "LIVE: Latest breaking news and analysis | CBC News Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
+      "author": "CBC News",
+      "desc": "",
+      "id": "5vfaDsMhCF4",
+      "logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5vfaDsMhCF4"
+    },
+    {
       "name": "연합뉴스TV",
       "title": "[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)",
       "group": "日韩新闻",
@@ -325,6 +673,18 @@
       "id": "6QZ_qc75ihU",
       "logo": "https://i.ytimg.com/vi/6QZ_qc75ihU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6QZ_qc75ihU"
+    },
+    {
+      "name": "KBS WORLD TV",
+      "title": "KBS KOREA On-Air",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/OxQQsIvJTTU/hqdefault.jpg",
+      "author": "KBS WORLD TV",
+      "desc": "",
+      "id": "OxQQsIvJTTU",
+      "logo": "https://i.ytimg.com/vi/OxQQsIvJTTU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OxQQsIvJTTU"
     },
     {
       "name": "YTN",
