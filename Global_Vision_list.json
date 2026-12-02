@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-30 05:08:09",
-  "count": 94,
+  "update_time": "2026-12-02 15:07:15",
+  "count": 58,
   "data": [
     {
       "name": "凤凰资讯",
-      "title": "【鳳凰衛視#24小時直播間 】應習近平主席邀請 朝鮮領導人金正恩將訪華｜神舟二十三號載人飛船返回任務圓滿成功｜西班牙議會選舉 首相承認敗選｜24-hour live news｜24小时直播间#鳳凰衛視",
+      "title": "【鳳凰衛視#24小時直播間 】習近平和彭麗媛同金正恩夫婦茶敘｜特朗普：美國在太空中測試武器｜俄羅斯“勇士”飛行表演隊飛抵珠海將亮相航展｜24-hour live news｜24小时直播间#鳳凰衛視",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/Ry--eMIjYLQ/hqdefault.jpg",
@@ -52,30 +52,6 @@
     },
     {
       "name": "TVBS新聞",
-      "title": "【LIVE】\"持輝達股票收巨額捐款\"民主黨:川普自肥!       西班牙變天!右派國會過半桑切斯認敗選｜FOCUS世界新聞",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/76wAKZjjLU8/hqdefault.jpg",
-      "author": "TVBS選新聞",
-      "desc": "",
-      "id": "76wAKZjjLU8",
-      "logo": "https://i.ytimg.com/vi/76wAKZjjLU8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=76wAKZjjLU8"
-    },
-    {
-      "name": "TVBS新聞",
-      "title": "【LIVE】週三起高溫30度｜20261130｜TVBS新聞網",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/QA0uZPGHFiA/hqdefault.jpg",
-      "author": "TVBS選新聞",
-      "desc": "",
-      "id": "QA0uZPGHFiA",
-      "logo": "https://i.ytimg.com/vi/QA0uZPGHFiA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QA0uZPGHFiA"
-    },
-    {
-      "name": "TVBS新聞",
       "title": "🔴【LIVE】#TVBS政經說 \"選\"出好政論！24小時陪你聊時事 #新聞大白話 #少康戰情室 #國民大會 #國民開小會",
       "group": "新闻",
       "tvg-id": "",
@@ -85,18 +61,6 @@
       "id": "LT2UpPGZsAA",
       "logo": "https://i.ytimg.com/vi/LT2UpPGZsAA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LT2UpPGZsAA"
-    },
-    {
-      "name": "TVBS新聞",
-      "title": "🔴【LIVE】TVBS新聞網最新地震觀測｜AI即時地震速報｜Earthquake",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/0eOhU2J_MXE/hqdefault.jpg",
-      "author": "TVBS選新聞",
-      "desc": "",
-      "id": "0eOhU2J_MXE",
-      "logo": "https://i.ytimg.com/vi/0eOhU2J_MXE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0eOhU2J_MXE"
     },
     {
       "name": "TVBS新聞",
@@ -112,19 +76,7 @@
     },
     {
       "name": "TVBS新聞台",
-      "title": "🔴11/30【LIVE】TVBS NEWS午間整點新聞 重點直播 Taiwan News 20261130",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/Yd2h9PWaV7I/hqdefault.jpg",
-      "author": "TVBS NEWS",
-      "desc": "",
-      "id": "Yd2h9PWaV7I",
-      "logo": "https://i.ytimg.com/vi/Yd2h9PWaV7I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Yd2h9PWaV7I"
-    },
-    {
-      "name": "TVBS新聞台",
-      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
+      "title": "🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/m_dhMSvUCIc/hqdefault.jpg",
@@ -148,7 +100,7 @@
     },
     {
       "name": "東森財經新聞台",
-      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송",
+      "title": "【黃仁勳12小時聽證會】EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송",
       "group": "财经",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/1I2iq41Akmo/hqdefault.jpg",
@@ -172,19 +124,7 @@
     },
     {
       "name": "東森新聞台",
-      "title": "🔴1130【Live】1140-1400東森午安新聞／雲林縣長驗票 驚爆選舉名冊、4袋空白票不見／蘿莉塔發文討論「台北市民」沈伯洋性向 網友群起砲轟／選後台股收復4萬點大關！台積電領軍盤中漲45元",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/uzE5kCfptoc/hqdefault.jpg",
-      "author": "東森新聞 CH51",
-      "desc": "",
-      "id": "uzE5kCfptoc",
-      "logo": "https://i.ytimg.com/vi/uzE5kCfptoc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=uzE5kCfptoc"
-    },
-    {
-      "name": "東森新聞台",
-      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
+      "title": "【黃仁勳12小時聽證會】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/V1p33hqPrUk/hqdefault.jpg",
@@ -220,30 +160,6 @@
     },
     {
       "name": "台視新聞台",
-      "title": "2026.11.30整點大頭條：【台視1300整點新聞】",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/gkPzYk97_1o/hqdefault.jpg",
-      "author": "台視新聞 TTV NEWS",
-      "desc": "",
-      "id": "gkPzYk97_1o",
-      "logo": "https://i.ytimg.com/vi/gkPzYk97_1o/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gkPzYk97_1o"
-    },
-    {
-      "name": "台視新聞台",
-      "title": "【完整公開】LIVE 曾雅妮 《微笑之後：曾雅妮》紀錄片",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/KlBjbAn-u6s/hqdefault.jpg",
-      "author": "台視新聞 TTV NEWS",
-      "desc": "",
-      "id": "KlBjbAn-u6s",
-      "logo": "https://i.ytimg.com/vi/KlBjbAn-u6s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KlBjbAn-u6s"
-    },
-    {
-      "name": "台視新聞台",
       "title": "台視新聞台HD 24 小時線上直播｜TAIWAN TTV NEWS HD (Live)｜台湾のTTV ニュースHD (生放送)｜대만 뉴스 라이브",
       "group": "新闻",
       "tvg-id": "",
@@ -253,18 +169,6 @@
       "id": "9iRAqBMakXY",
       "logo": "https://i.ytimg.com/vi/9iRAqBMakXY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9iRAqBMakXY"
-    },
-    {
-      "name": "華視新聞資訊HD",
-      "title": "地震即時警報與監測直播｜降雨即時資訊｜華視公眾安全資訊觀測站",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/KMMHw8rllic/hqdefault.jpg",
-      "author": "華視新聞 CH52",
-      "desc": "",
-      "id": "KMMHw8rllic",
-      "logo": "https://i.ytimg.com/vi/KMMHw8rllic/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KMMHw8rllic"
     },
     {
       "name": "華視新聞資訊HD",
@@ -289,66 +193,6 @@
       "id": "TCnaIE_SAtM",
       "logo": "https://i.ytimg.com/vi/TCnaIE_SAtM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=TCnaIE_SAtM"
-    },
-    {
-      "name": "民視新聞台",
-      "title": "【直播完整版】1130 紀錄片《微笑之後：曾雅妮》試映會 球后曾雅妮合體導演陳惟揚亮相｜民視快新聞｜",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/x1th7ScnxM0/hqdefault.jpg",
-      "author": "民視新聞網 Formosa TV News network",
-      "desc": "",
-      "id": "x1th7ScnxM0",
-      "logo": "https://i.ytimg.com/vi/x1th7ScnxM0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=x1th7ScnxM0"
-    },
-    {
-      "name": "民視新聞台",
-      "title": "【直播完整版】1130 「船長」下午繼續出航！ 沈伯洋隊謝票走遍港湖松信 謝謝小水滴一路相挺！(松山信義場)｜民視快新聞｜",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/3TIqVPnArw4/hqdefault.jpg",
-      "author": "民視新聞網 Formosa TV News network",
-      "desc": "",
-      "id": "3TIqVPnArw4",
-      "logo": "https://i.ytimg.com/vi/3TIqVPnArw4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3TIqVPnArw4"
-    },
-    {
-      "name": "民視新聞台",
-      "title": "⏰2026/11/30【#民視午間新聞 LIVE】西班牙大選變天！總理桑傑士認敗選 ／硬仗！國會聽證會本週登場  黃仁勳聘頂尖律師備戰／沈伯洋謝票車掃前往內湖南港 小水滴齊聚喊加油",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/BnaGiH10_VQ/hqdefault.jpg",
-      "author": "民視新聞網 Formosa TV News network",
-      "desc": "",
-      "id": "BnaGiH10_VQ",
-      "logo": "https://i.ytimg.com/vi/BnaGiH10_VQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BnaGiH10_VQ"
-    },
-    {
-      "name": "民視新聞台",
-      "title": "【直播完整版】1130 選情後各黨執行新規劃! 民進黨團回應說明 ｜民視快新聞｜",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/WGd_XiMx3EY/hqdefault.jpg",
-      "author": "民視新聞網 Formosa TV News network",
-      "desc": "",
-      "id": "WGd_XiMx3EY",
-      "logo": "https://i.ytimg.com/vi/WGd_XiMx3EY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WGd_XiMx3EY"
-    },
-    {
-      "name": "民視新聞台",
-      "title": "【直播完整版】1130 承諾兌現政見! 何欣純今往海線謝票車掃｜民視快新聞｜",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/I_4DoWjyR0Q/hqdefault.jpg",
-      "author": "民視新聞網 Formosa TV News network",
-      "desc": "",
-      "id": "I_4DoWjyR0Q",
-      "logo": "https://i.ytimg.com/vi/I_4DoWjyR0Q/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I_4DoWjyR0Q"
     },
     {
       "name": "民視新聞台",
@@ -388,7 +232,7 @@
     },
     {
       "name": "三立新聞台",
-      "title": "洋流之後 台灣新浪潮🔴LIVE 三立新聞 CH54頻道｜ 24小時即時新聞｜Taiwan SET News 24h Live｜@setnews-ch54",
+      "title": "🔴LIVE 三立新聞 CH54頻道｜ 24小時即時新聞｜Taiwan SET News 24h Live｜@setnews-ch54",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/yeYC0mbSIOo/hqdefault.jpg",
@@ -397,18 +241,6 @@
       "id": "yeYC0mbSIOo",
       "logo": "https://i.ytimg.com/vi/yeYC0mbSIOo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yeYC0mbSIOo"
-    },
-    {
-      "name": "三立新聞台",
-      "title": "🔴 三立新聞 LIVE 海外版直播|SET Live NEWS│SET LIVE ニュースオンライン放送│대만 채널SET뉴스 24시대만 SET뉴스 채널   @setnews-ch54",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/hGJkDZDchYI/hqdefault.jpg",
-      "author": "三立新聞LIVE",
-      "desc": "",
-      "id": "hGJkDZDchYI",
-      "logo": "https://i.ytimg.com/vi/hGJkDZDchYI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=hGJkDZDchYI"
     },
     {
       "name": "CGTN",
@@ -436,18 +268,6 @@
     },
     {
       "name": "USTV 非凡電視",
-      "title": "USTV非凡電視",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/wAUx3pywTt8/hqdefault.jpg",
-      "author": "USTV 非凡電視",
-      "desc": "",
-      "id": "wAUx3pywTt8",
-      "logo": "https://i.ytimg.com/vi/wAUx3pywTt8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wAUx3pywTt8"
-    },
-    {
-      "name": "USTV 非凡電視",
       "title": "【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz",
       "group": "新闻",
       "tvg-id": "",
@@ -457,30 +277,6 @@
       "id": "eA6Aczd3FZM",
       "logo": "https://i.ytimg.com/vi/eA6Aczd3FZM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=eA6Aczd3FZM"
-    },
-    {
-      "name": "鏡電視新聞台",
-      "title": "#洋流 感謝祭！#沈伯洋 謝票暖喊「大家都很棒」！下一步「加倍努力」守住這個國家！願任蔣萬安資安顧問！小水滴盼風雲再起！#國民黨 逼宮大戲上演？白營喊價籌碼？｜#中午鏡來講 20261130",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/NWqIPR-IL1c/hqdefault.jpg",
-      "author": "鏡新聞",
-      "desc": "",
-      "id": "NWqIPR-IL1c",
-      "logo": "https://i.ytimg.com/vi/NWqIPR-IL1c/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NWqIPR-IL1c"
-    },
-    {
-      "name": "鏡電視新聞台",
-      "title": "直播／蘇巧慧感恩謝票　汐止ｘ北海岸大車掃｜20261130",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/3pCeNognbMw/hqdefault.jpg",
-      "author": "鏡新聞",
-      "desc": "",
-      "id": "3pCeNognbMw",
-      "logo": "https://i.ytimg.com/vi/3pCeNognbMw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3pCeNognbMw"
     },
     {
       "name": "鏡電視新聞台",
@@ -495,52 +291,16 @@
       "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o"
     },
     {
-      "name": "CCTV4美洲",
-      "title": "【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW",
+      "name": "新唐人亞太台",
+      "title": "【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026",
       "group": "综合",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/fMbq8IaIDxk/hqdefault.jpg",
-      "author": "LIVE NOW",
+      "tvg-logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
+      "author": "新唐人電視台",
       "desc": "",
-      "id": "fMbq8IaIDxk",
-      "logo": "https://i.ytimg.com/vi/fMbq8IaIDxk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fMbq8IaIDxk"
-    },
-    {
-      "name": "CCTV4美洲",
-      "title": "【正在直播：CCTV中文国际（亚洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW",
-      "group": "综合",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/X-HTZdV960U/hqdefault.jpg",
-      "author": "LIVE NOW",
-      "desc": "",
-      "id": "X-HTZdV960U",
-      "logo": "https://i.ytimg.com/vi/X-HTZdV960U/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=X-HTZdV960U"
-    },
-    {
-      "name": "大愛電視HD",
-      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (25集)",
-      "group": "综合",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
-      "author": "大愛電視 Tzu Chi DaAiVideo",
-      "desc": "",
-      "id": "pM-1ytfQhos",
-      "logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pM-1ytfQhos"
-    },
-    {
-      "name": "大愛電視HD",
-      "title": "大愛二臺HD Live 全球直播  | 現正播映：大愛劇_幸福的起點 (25集)",
-      "group": "综合",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
-      "author": "大愛電視 Tzu Chi DaAiVideo",
-      "desc": "",
-      "id": "QDxRJP-wfeI",
-      "logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QDxRJP-wfeI"
+      "id": "IhMETQF5zd4",
+      "logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IhMETQF5zd4"
     },
     {
       "name": "skynews",
@@ -604,18 +364,6 @@
     },
     {
       "name": "CNN TÜRK",
-      "title": "LIVE: Latest News Headlines and Events From All Over the World",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/ogMaukPITDE/hqdefault.jpg",
-      "author": "CNN TÜRK",
-      "desc": "",
-      "id": "ogMaukPITDE",
-      "logo": "https://i.ytimg.com/vi/ogMaukPITDE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ogMaukPITDE"
-    },
-    {
-      "name": "CNN TÜRK",
       "title": "CNN TÜRK - 🔴 Canlı Yayın ᴴᴰ - Canlı TV izle | HABER",
       "group": "国际新闻",
       "tvg-id": "",
@@ -625,30 +373,6 @@
       "id": "6N8_r2uwLEc",
       "logo": "https://i.ytimg.com/vi/6N8_r2uwLEc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6N8_r2uwLEc"
-    },
-    {
-      "name": "Habertürk TV Canlı Yayın ᴴᴰ",
-      "title": "CANLI HABER - Güvenli liman yatırımcısını küstürdü mü?",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/s4KIyYkwiM0/hqdefault.jpg",
-      "author": "Habertürk TV",
-      "desc": "",
-      "id": "s4KIyYkwiM0",
-      "logo": "https://i.ytimg.com/vi/s4KIyYkwiM0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=s4KIyYkwiM0"
-    },
-    {
-      "name": "Habertürk TV Canlı Yayın ᴴᴰ",
-      "title": "🔴 CANLI | Son Dakika, Sıcak Gelişmeler, Gündem",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/CJHVSYHpVvc/hqdefault.jpg",
-      "author": "Habertürk TV",
-      "desc": "",
-      "id": "CJHVSYHpVvc",
-      "logo": "https://i.ytimg.com/vi/CJHVSYHpVvc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=CJHVSYHpVvc"
     },
     {
       "name": "Habertürk TV Canlı Yayın ᴴᴰ",
@@ -759,6 +483,18 @@
       "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
     },
     {
+      "name": "CBS News",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg",
+      "author": "CBS News",
+      "desc": "",
+      "id": "nOGXnVL1Y_w",
+      "logo": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nOGXnVL1Y_w"
+    },
+    {
       "name": "TRT World",
       "title": "LIVE: Watch TRT World",
       "group": "国际新闻",
@@ -796,6 +532,18 @@
     },
     {
       "name": "ABC News",
+      "title": "LIVE: ABC News Live - Wednesday, December 2",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
+      "author": "ABC News",
+      "desc": "",
+      "id": "YhjgOZJg9G4",
+      "logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YhjgOZJg9G4"
+    },
+    {
+      "name": "ABC News",
       "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
       "group": "国际新闻",
       "tvg-id": "",
@@ -807,88 +555,100 @@
       "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "[🔴속보] \"흉기난동 피의자, 스토킹 가해 전력\"…사건 발생 중학교 교직원 스토킹하다 최근 교육청 중징계 / 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "BBC News",
+      "title": "Watch BBC News",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/4uY2TUm9b7g/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg",
+      "author": "BBC News",
       "desc": "",
-      "id": "4uY2TUm9b7g",
-      "logo": "https://i.ytimg.com/vi/4uY2TUm9b7g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4uY2TUm9b7g"
+      "id": "-NabWfv-VdA",
+      "logo": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-NabWfv-VdA"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "[🔴속보] 10조원대 증안펀드 가동 돌입…오늘부터 자금 납입｜'널뛰기 증시' 잡는다…펀드 규모도 확대/ 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "NHK WORLD-JAPAN",
+      "title": "LIVE: NHK WORLD-JAPAN News",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/EcUMvMtw9ao/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/IimtbuqYIE8/hqdefault.jpg",
+      "author": "NHK WORLD-JAPAN",
       "desc": "",
-      "id": "EcUMvMtw9ao",
-      "logo": "https://i.ytimg.com/vi/EcUMvMtw9ao/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=EcUMvMtw9ao"
+      "id": "IimtbuqYIE8",
+      "logo": "https://i.ytimg.com/vi/IimtbuqYIE8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IimtbuqYIE8"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "[🔴속보] 세종 한 중학교서 흉기 난동…경찰 \"흉기 난동 피의자 검거\"｜외부인 침입해 교직원등 3명 중상…전교생 조기 귀가 조처 / 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "WION",
+      "title": "WION LIVE News | Latest News Updates From Across The World | English News | Top International News",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/mokDPpqevUM/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/X-7LAkvfA5s/hqdefault.jpg",
+      "author": "WION",
       "desc": "",
-      "id": "mokDPpqevUM",
-      "logo": "https://i.ytimg.com/vi/mokDPpqevUM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mokDPpqevUM"
+      "id": "X-7LAkvfA5s",
+      "logo": "https://i.ytimg.com/vi/X-7LAkvfA5s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X-7LAkvfA5s"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "'조희대 탄핵' 입장 정리하나…사법연수원 모인 법관대표들｜법관대표회의 정족수 채워 개의 [현장쏙] / 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "WION",
+      "title": "WION LIVE News | World Latest English News | International News | Top English News | Live",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/xqebPKaiyDc/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg",
+      "author": "WION",
       "desc": "",
-      "id": "xqebPKaiyDc",
-      "logo": "https://i.ytimg.com/vi/xqebPKaiyDc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xqebPKaiyDc"
+      "id": "vfszY1JYbMc",
+      "logo": "https://i.ytimg.com/vi/vfszY1JYbMc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vfszY1JYbMc"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "[🔴속보] 세종시 중학교서 흉기 난동…\"교직원 3명 중상\" /연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة - البث الحي",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/72_hxMTTnAI/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/FelGGahCbS8/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
       "desc": "",
-      "id": "72_hxMTTnAI",
-      "logo": "https://i.ytimg.com/vi/72_hxMTTnAI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=72_hxMTTnAI"
+      "id": "FelGGahCbS8",
+      "logo": "https://i.ytimg.com/vi/FelGGahCbS8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FelGGahCbS8"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "[🔴속보] '최고 21도' 12월에 때아닌 봄?…역대급 일교차 주의   / 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة مباشر - البث الحي",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/fYXle7Yl34U/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/N8xxOD0nT1Y/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
       "desc": "",
-      "id": "fYXle7Yl34U",
-      "logo": "https://i.ytimg.com/vi/fYXle7Yl34U/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fYXle7Yl34U"
+      "id": "N8xxOD0nT1Y",
+      "logo": "https://i.ytimg.com/vi/N8xxOD0nT1Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=N8xxOD0nT1Y"
     },
     {
-      "name": "연합뉴스TV",
-      "title": "일교차 15도 안팎 '오락가락'한 날씨…낮 최고 기온 20도까지 올라｜동쪽은 건조하고 강한 바람에 산불 조심 [뉴스쏙] / 연합뉴스TV(YonhapnewsTV)",
-      "group": "日韩新闻",
+      "name": "半島阿拉伯語台",
+      "title": "قناة الجزيرة الآن - البث الحي",
+      "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/Y_cR5uKnyis/hqdefault.jpg",
-      "author": "연합뉴스TV",
+      "tvg-logo": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg",
+      "author": "AlJazeera Arabic  قناة الجزيرة",
       "desc": "",
-      "id": "Y_cR5uKnyis",
-      "logo": "https://i.ytimg.com/vi/Y_cR5uKnyis/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Y_cR5uKnyis"
+      "id": "bNyUyrR0PHo",
+      "logo": "https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bNyUyrR0PHo"
+    },
+    {
+      "name": "Sky News Arabia",
+      "title": "البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg",
+      "author": "سكاي نيوز عربية",
+      "desc": "",
+      "id": "ppgTP8xQQsM",
+      "logo": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ppgTP8xQQsM"
     },
     {
       "name": "연합뉴스TV",
@@ -904,18 +664,6 @@
     },
     {
       "name": "KBS WORLD TV",
-      "title": "Vibing with K-POP | KBS WORLD TV",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/-rleEnGt__s/hqdefault.jpg",
-      "author": "KBS WORLD TV",
-      "desc": "",
-      "id": "-rleEnGt__s",
-      "logo": "https://i.ytimg.com/vi/-rleEnGt__s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-rleEnGt__s"
-    },
-    {
-      "name": "KBS WORLD TV",
       "title": "KBS KOREA On-Air",
       "group": "日韩新闻",
       "tvg-id": "",
@@ -925,78 +673,6 @@
       "id": "OxQQsIvJTTU",
       "logo": "https://i.ytimg.com/vi/OxQQsIvJTTU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OxQQsIvJTTU"
-    },
-    {
-      "name": "YTN",
-      "title": "이대로면 LA는 '섬뜩'…미 집어삼킨 '기현상' [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/MO64YM2jc2w/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "MO64YM2jc2w",
-      "logo": "https://i.ytimg.com/vi/MO64YM2jc2w/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MO64YM2jc2w"
-    },
-    {
-      "name": "YTN",
-      "title": "세종 중학교 흉기 난동…스토킹 벌금형 받은 남성 또 범행 [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/ZHZd_5eAcfg/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "ZHZd_5eAcfg",
-      "logo": "https://i.ytimg.com/vi/ZHZd_5eAcfg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ZHZd_5eAcfg"
-    },
-    {
-      "name": "YTN",
-      "title": "약은 한국으로, 쓰레기는 대마도에...'스시자로' 열풍이 부른 거센 후폭풍 [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/RL0vHKy3C6g/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "RL0vHKy3C6g",
-      "logo": "https://i.ytimg.com/vi/RL0vHKy3C6g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RL0vHKy3C6g"
-    },
-    {
-      "name": "YTN",
-      "title": "우크라, 푸틴의 자존심 '통째로' 날리나...\"가장 파괴적인 공격\" [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/Ufc8GwUf7d8/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "Ufc8GwUf7d8",
-      "logo": "https://i.ytimg.com/vi/Ufc8GwUf7d8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Ufc8GwUf7d8"
-    },
-    {
-      "name": "YTN",
-      "title": "사생활 논란 넘어 국가안보 문제로…트럼프까지 겨눈 '젠슨 황 청문회' [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/RKviIh0b6-4/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "RKviIh0b6-4",
-      "logo": "https://i.ytimg.com/vi/RKviIh0b6-4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RKviIh0b6-4"
-    },
-    {
-      "name": "YTN",
-      "title": "미, 기밀 보고서에 담긴 '충격 정황'…이란에 뒤통수 맞은 머스크 '피바람' [에디터픽] / YTN",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/epPonsySoo8/hqdefault.jpg",
-      "author": "YTN",
-      "desc": "",
-      "id": "epPonsySoo8",
-      "logo": "https://i.ytimg.com/vi/epPonsySoo8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=epPonsySoo8"
     },
     {
       "name": "YTN",
@@ -1012,123 +688,15 @@
     },
     {
       "name": "MBCNEWS",
-      "title": "국회 기후에너지환경노동위원회 전체회의 - [끝까지LIVE] MBC중계방송 2026년 11월 30일",
+      "title": "[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스",
       "group": "日韩新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/3Z6DWBvQs8k/hqdefault.jpg",
+      "tvg-logo": "https://i.ytimg.com/vi/q9bM12ucTIY/hqdefault.jpg",
       "author": "MBCNEWS",
       "desc": "",
-      "id": "3Z6DWBvQs8k",
-      "logo": "https://i.ytimg.com/vi/3Z6DWBvQs8k/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3Z6DWBvQs8k"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "이 대통령 주재 '마약범죄 전면전' 범정부 전략회의 - [끝까지LIVE] MBC중계방송 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/jpqtLcP9spM/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "jpqtLcP9spM",
-      "logo": "https://i.ytimg.com/vi/jpqtLcP9spM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jpqtLcP9spM"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "민주 \"조희대 탄핵안 마무리 단계\"...오후 공동추진단 회의 - [끝까지LIVE] MBC중계방송 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/nq-OwSh9PLY/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "nq-OwSh9PLY",
-      "logo": "https://i.ytimg.com/vi/nq-OwSh9PLY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nq-OwSh9PLY"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "\"예산안 시한 내 처리\"‥ \"미래약탈 예산\" - [LIVE] MBC 뉴스외전 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/Mx1SEX7Axz0/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "Mx1SEX7Axz0",
-      "logo": "https://i.ytimg.com/vi/Mx1SEX7Axz0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Mx1SEX7Axz0"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "[속보] 세종 중학교서 흉기 피습..교직원 1명 심정지..전직 공무원, '스토킹 피해자' 근무지서 범행 - [MBC뉴스속보] MBC뉴스 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/SGYDfb00r_I/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "SGYDfb00r_I",
-      "logo": "https://i.ytimg.com/vi/SGYDfb00r_I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=SGYDfb00r_I"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "2026년 하반기 전국법관대표회의 개의..'조희대 대법원장 탄핵 추진'에 규탄 의견 모으나 - [현장PLAY] MBC뉴스 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/LpYEJo_dJ3w/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "LpYEJo_dJ3w",
-      "logo": "https://i.ytimg.com/vi/LpYEJo_dJ3w/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=LpYEJo_dJ3w"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "[속보] \"김정은, 시진핑 초청 곧 중국 방문\"..단둥 '분주'..철교 '가림막' 호텔 '올스톱' - [MBC뉴스속보] MBC뉴스 2026년 11월 30일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/RrkcW_KSu3Y/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "RrkcW_KSu3Y",
-      "logo": "https://i.ytimg.com/vi/RrkcW_KSu3Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RrkcW_KSu3Y"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "떨리는 눈빛에서 울먹임까지, 감정 잡는 AI..\"어떤 게 진짜 트럼프?\" 영화·풍자판 삼킨다 - [핫이슈PLAY] MBC뉴스 2026년 11월 29일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/RMZ27tHLJo4/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "RMZ27tHLJo4",
-      "logo": "https://i.ytimg.com/vi/RMZ27tHLJo4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RMZ27tHLJo4"
-    },
-    {
-      "name": "MBCNEWS",
-      "title": "'윤석열 무죄 가능'..특검·판사 고발 '엄포'..선 넘는 '내란 옹호'..전두환 재심까지 '들썩'' - [핫이슈PLAY] MBC뉴스 2026년 11월 29일",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/ImIrZMbyWWM/hqdefault.jpg",
-      "author": "MBCNEWS",
-      "desc": "",
-      "id": "ImIrZMbyWWM",
-      "logo": "https://i.ytimg.com/vi/ImIrZMbyWWM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ImIrZMbyWWM"
-    },
-    {
-      "name": "Claude FM",
-      "title": "Claude FM 🎵 music for thinking and building",
-      "group": "音乐",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/tRsQsTMvPNg/hqdefault.jpg",
-      "author": "Claude",
-      "desc": "",
-      "id": "tRsQsTMvPNg",
-      "logo": "https://i.ytimg.com/vi/tRsQsTMvPNg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tRsQsTMvPNg"
+      "id": "q9bM12ucTIY",
+      "logo": "https://i.ytimg.com/vi/q9bM12ucTIY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q9bM12ucTIY"
     }
   ]
 }
