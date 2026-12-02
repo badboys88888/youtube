@@ -116,6 +116,7 @@ _HOURS24_MARKERS = (
     "24/7", "24x7",
     "24時間", "24시간",
     "24h", "24 h", "24-hour",
+    "全球直播",
 )
 
 
@@ -513,6 +514,40 @@ def run():
         channel_tvg_id = ch.get("tvg-id") or ch.get("tiv-id") or ""
 
         for vid, list_title, list_channel in vids:
+            # 直接指定视频号 (channels.json 里写 watch?v=...): 列表标题/频道为空。
+            # 用户明确指定了这个号就是背书, 只要取到标题且不是已结束就收录,
+            # 不要求开播时长/标题标记 (Actions 里详情常被拦, 否则指定的号也会被剔)。
+            if not list_title and not list_channel:
+                print(f"   🔄 获取详情: {vid} ...")
+                real_title, page_logo, live, author, desc = fetch_video_page_metadata(vid)
+                if live and live.get("end"):
+                    dropped["ended"] += 1
+                    print(f"   🚫 跳过: {vid} | 已结束的直播(已变录播)")
+                    time.sleep(1)
+                    continue
+                if not real_title:
+                    dropped["unverified"] += 1
+                    print(f"   🚫 跳过: {vid} | 直接指定视频但取不到标题")
+                    time.sleep(1)
+                    continue
+                print(f"   ⏱ 状态: 直接指定视频 (用户指定)")
+                logo_url = resolve_logo(ch, icon_files, page_logo)
+                output.append({
+                    "name": name,
+                    "title": real_title,
+                    "group": ch.get("group", "LIVE"),
+                    "tvg-id": channel_tvg_id,
+                    "tvg-logo": logo_url,
+                    "author": author,
+                    "desc": desc,
+                    "id": vid,
+                    "logo": logo_url,
+                    "url": f"https://www.youtube.com/watch?v={vid}"
+                })
+                print(f"   ✅ 成功: {vid} | 标题: {real_title[:30]} | Logo: {'有' if logo_url else '无'} | 详情: {'有' if (author or desc) else '无'}")
+                time.sleep(1)
+                continue
+
             # A 路 / C 路只用列表标题判定, 不依赖详情抓取 (Actions 里详情常被拦)。
             # A: 标题带 24 小时标记; C: 标题像该频道的主直播 (频道名在前段 + live 词)。
             # 任一命中即保留, 详情只用来补 logo/作者/简介, 拿不到也不影响收录。
