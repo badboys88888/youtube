@@ -258,5 +258,45 @@
     "name": "Claude FM",
     "group": "音乐",
     "url": "https://www.youtube.com/watch?v=tRsQsTMvPNg"
+  },
+  {
+    "name": "ANNnewsCH",
+    "group": "日韩新闻",
+    "url": "https://www.youtube.com/watch?v=coYw-eVU0Ks"
+  },
+  {
+    "name": "日テレNEWS",
+    "group": "日韩新闻",
+    "url": "https://www.youtube.com/@ntv_news"
+  },
+  {
+    "name": "TBS NEWS DIG",
+    "group": "日韩新闻",
+    "url": "https://www.youtube.com/watch?v=Anr15FA9OCI"
+  },
+  {
+    "name": "ウェザーニュース",
+    "group": "日韩新闻",
+    "url": "https://www.youtube.com/@weathernews"
+  },
+  {
+    "name": "CNN Indonesia",
+    "group": "东南亚",
+    "url": "https://www.youtube.com/watch?v=jWfQVN-XKSg"
+  },
+  {
+    "name": "iNews",
+    "group": "东南亚",
+    "url": "https://www.youtube.com/watch?v=YFqTvI7dSc0"
+  },
+  {
+    "name": "tvOneNews",
+    "group": "东南亚",
+    "url": "https://www.youtube.com/@tvOneNews"
+  },
+  {
+    "name": "KompasTV",
+    "group": "东南亚",
+    "url": "https://www.youtube.com/@KompasTV"
   }
 ]
