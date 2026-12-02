@@ -109,26 +109,57 @@ def parse_live_details(page):
     return best
 
 
-def judge_live(live):
+# 标题里的 24 小时标记 (多语言): 出现即视为 24/7 常驻流。
+# 台湾台常用 24小時/24小时, 国际台常用 24/7, 日韩台用 24時間/24시간。
+_HOURS24_MARKERS = (
+    "24小時", "24小时",
+    "24/7",
+    "24時間", "24시간",
+    "24h", "24 h", "24-hour",
+)
+
+
+def has_24h_marker(title):
+    """标题是否带 24 小时标记。大小写不敏感, 中日韩文直接比对。"""
+    if not title:
+        return False
+    t = title.lower()
+    return any(m.lower() in t for m in _HOURS24_MARKERS)
+
+
+def judge_live(live, title=""):
     """判断一条流是否收录。返回 (是否保留, 原因)。
 
-    原则: 能证明是"已结束/临时/未开播"的才剔除; 验证不到的一律放行, 怕误杀。
+    24/7 判定两条路, 任一满足即保留:
+      A. 标题带 24 小时标记 (24小時/24/7/24h/24時間/24시간 等) 且正在直播
+      B. 正在直播且已开播 >= MIN_LIVE_HOURS (48 小时)
+    A 路兜住标题写明 24 小时的台 (台湾台基本都有 24小時);
+    B 路兜住标题没写、但确实常年开播的台 (Sky News / Al Jazeera / DW
+    这类国际台标题里往往没有 24/7, 只能靠开播时长认)。
+    两条都不满足 -> 剔除。无法验证开播时间、标题又无标记的也不再放行
+    (以前"无法验证就放行"是临时流混进来的口子: yt-dlp/oEmbed 拿不到
+    开播时间时直接放行, 事件流就全进来了)。
     """
-    if not live:
-        return True, "页面无直播信息, 无法验证, 放行"
-    if live.get("end"):
+    marker = has_24h_marker(title)
+    if live and live.get("end"):
         return False, "已结束的直播(已变录播)"
-    if live.get("is_live_now"):
+    if live and live.get("is_live_now"):
         start = live.get("start")
         if start:
             age_h = (datetime.now(timezone.utc) - start).total_seconds() / 3600
             if age_h >= MIN_LIVE_HOURS:
                 return True, f"已开播 {age_h:.0f} 小时"
+            if marker:
+                return True, f"标题带 24 小时标记 (仅开播 {age_h:.1f} 小时)"
             return False, f"临时直播(仅开播 {age_h:.1f} 小时, 不满 {MIN_LIVE_HOURS} 小时)"
-        return True, "直播中但页面无开播时间, 放行"
-    if live.get("start"):
+        if marker:
+            return True, "标题带 24 小时标记 (无开播时间)"
+        return False, "直播中但无开播时间, 无法验证, 剔除"
+    if live and live.get("start"):
         return False, "未开播(预约流)"
-    return True, "无法判定状态, 放行"
+    if marker:
+        return True, "标题带 24 小时标记 (状态未验证)"
+    return False, "无法验证直播状态, 剔除"
 
 
 def _json_str(page, key, scope=None):
@@ -366,7 +397,7 @@ def run():
 
     icon_files = list_icon_files()
     total = len(CHANNELS)
-    dropped = {"ended": 0, "temp": 0, "upcoming": 0}
+    dropped = {"ended": 0, "temp": 0, "upcoming": 0, "unverified": 0}
 
     for idx, ch in enumerate(CHANNELS, 1):
         name = ch.get("name", "unknown")
@@ -395,12 +426,14 @@ def run():
 
             # 标题和 tvg-logo 均优先从视频网页读取；同一页顺带验直播状态、取详情。
             real_title, page_logo, live, author, desc = fetch_video_page_metadata(vid)
-            keep, reason = judge_live(live)
+            keep, reason = judge_live(live, real_title or name)
             if not keep:
                 if "已结束" in reason:
                     dropped["ended"] += 1
                 elif "未开播" in reason:
                     dropped["upcoming"] += 1
+                elif "无法验证" in reason:
+                    dropped["unverified"] += 1
                 else:
                     dropped["temp"] += 1
                 print(f"   🚫 跳过: {vid} | {reason}")
@@ -451,7 +484,7 @@ def run():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     print(f"\n🎉 JSON生成完成，共 {len(output)} 条直播"
-          f"（剔除: 已结束 {dropped['ended']} / 临时 {dropped['temp']} / 未开播 {dropped['upcoming']}）")
+          f"（剔除: 已结束 {dropped['ended']} / 临时 {dropped['temp']} / 未开播 {dropped['upcoming']} / 无法验证 {dropped['unverified']}）")
 
 
 if __name__ == "__main__":
