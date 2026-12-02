@@ -113,7 +113,7 @@ def parse_live_details(page):
 # 台湾台常用 24小時/24小时, 国际台常用 24/7, 日韩台用 24時間/24시간。
 _HOURS24_MARKERS = (
     "24小時", "24小时",
-    "24/7",
+    "24/7", "24x7",
     "24時間", "24시간",
     "24h", "24 h", "24-hour",
 )
@@ -160,6 +160,52 @@ def judge_live(live, title=""):
     if marker:
         return True, "标题带 24 小时标记 (状态未验证)"
     return False, "无法验证直播状态, 剔除"
+
+
+# 标题里的 live 类指示词 (多语言): 主直播标题里一般都有。
+_LIVE_WORDS = (
+    "live", "watch", "livestream", "on air", "stream",
+    "直播", "直擊", "直击",
+    "مباشر", "بث",
+    "en vivo", "ao vivo",
+    "прямой", "canlı",
+)
+
+# 频道名里去掉的通用词, 剩下的才是识别用的关键部分。
+_FEED_NAME_STOP = {
+    "news", "tv", "channel", "hd", "live", "official",
+    "english", "arabic", "world", "japan", "international",
+}
+
+
+def _norm_feed_text(s):
+    """归一化标题/频道名: 小写, 保留各语种字母数字, 其余变空格。"""
+    s = (s or "").lower()
+    s = re.sub(r"[^\w\u4e00-\u9fff\u0600-\u06ff\u0400-\u04ff]+", " ", s, flags=re.UNICODE)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def is_main_feed_title(title, channel_name):
+    """标题是否像该频道的主直播 (24/7 台)。
+
+    只用 /streams 列表里直接拿到的标题和频道名, 不依赖详情抓取
+    (GitHub Actions 里 yt-dlp 详情和网页都被 YouTube 机器人验证拦住)。
+    判定: 标题含 live 类指示词, 且频道名关键部分出现在标题前 45 个字符内
+    (主直播标题以频道名开头或靠近开头; 事件流即使末尾带频道名,
+    也是追加的标签, 关键部分不在前段)。标题带 24 小时标记的走 A 路,
+    这里只兜住标题没标记的国际台 (Sky News / Al Jazeera / DW / 大愛等)。
+    """
+    t = _norm_feed_text(title)
+    c = _norm_feed_text(channel_name)
+    if not t or not c:
+        return False
+    if not any(w in t for w in _LIVE_WORDS):
+        return False
+    parts = [w for w in c.split() if w not in _FEED_NAME_STOP and len(w) >= 3]
+    if not parts:
+        parts = c.split()
+    head = t[:45]
+    return any(p in head for p in parts)
 
 
 def _json_str(page, key, scope=None):
@@ -352,9 +398,16 @@ def resolve_logo(ch, icon_files, page_logo):
 
 
 def get_live_ids_from_streams(streams_url, timeout=60):
+    """枚举 /streams 正在直播的视频, 返回 [(vid, title, channel)]。
+
+    标题和频道名直接取自列表输出, 不再丢掉: A 路 (24 小时标记) 和
+    C 路 (主直播标题) 只用这两个字段就能判定, 不依赖详情抓取。
+    上限 30 (原来 10): WION/NDTV 这类台同时挂十几条事件流, 24/7 台
+    会被挤到 10 条之外漏掉。
+    """
     cmd = [
         "yt-dlp", "--quiet", "--no-warnings", "--dump-json",
-        "--flat-playlist", "--playlist-end", "10",
+        "--flat-playlist", "--playlist-end", "30",
         "--no-check-certificates", streams_url
     ]
     print(f"   执行: {' '.join(cmd)}")
@@ -363,7 +416,7 @@ def get_live_ids_from_streams(streams_url, timeout=60):
         if r.returncode != 0 and r.stderr:
             print(f"   ⚠️ yt-dlp stderr: {r.stderr.strip()[:300]}")
 
-        live_ids = []
+        live = []
         for line in (r.stdout or "").strip().splitlines():
             if not line.strip():
                 continue
@@ -374,9 +427,12 @@ def get_live_ids_from_streams(streams_url, timeout=60):
 
             vid = info.get("id") or ""
             if info.get("live_status") == "is_live" and len(vid) >= 10:
-                live_ids.append(vid)
-                print(f"   🎥 直播: {vid}")
-        return live_ids
+                title = (info.get("title") or "").strip()
+                channel = (info.get("playlist_uploader")
+                           or info.get("playlist_channel") or "").strip()
+                live.append((vid, title, channel))
+                print(f"   🎥 直播: {vid} | {title[:50]}")
+        return live
     except subprocess.TimeoutExpired:
         print(f"   ⏱ 超时({timeout}s): {streams_url}")
         return []
@@ -390,9 +446,11 @@ def is_channel_home(url):
 
 
 def get_video_ids(url):
+    """返回 [(vid, list_title, list_channel)]。直接指定视频号的没有列表标题,
+    用 ("", "") 占位, 下游走详情抓取那条路。"""
     if "v=" in url:
         vid = url.split("v=")[1].split("&")[0]
-        return [vid] if vid else []
+        return [(vid, "", "")] if vid else []
 
     if is_channel_home(url):
         base = url.rstrip("/")
@@ -454,30 +512,53 @@ def run():
         # 兼容 JSON 中 tvg-id 或误写的 tiv-id；没有配置时留空，不使用视频 ID 代替。
         channel_tvg_id = ch.get("tvg-id") or ch.get("tiv-id") or ""
 
-        for vid in vids:
-            print(f"   🔄 获取详情: {vid} ...")
+        for vid, list_title, list_channel in vids:
+            # A 路 / C 路只用列表标题判定, 不依赖详情抓取 (Actions 里详情常被拦)。
+            # A: 标题带 24 小时标记; C: 标题像该频道的主直播 (频道名在前段 + live 词)。
+            # 任一命中即保留, 详情只用来补 logo/作者/简介, 拿不到也不影响收录。
+            list_keep = None
+            if list_title and has_24h_marker(list_title):
+                list_keep = "标题带 24 小时标记 (列表标题)"
+            elif list_title and is_main_feed_title(list_title, list_channel or name):
+                list_keep = "主直播标题 (列表标题)"
 
-            # 标题和 tvg-logo 均优先从视频网页读取；同一页顺带验直播状态、取详情。
-            real_title, page_logo, live, author, desc = fetch_video_page_metadata(vid)
-            keep, reason = judge_live(live, real_title or name)
-            if not keep:
-                if "已结束" in reason:
+            if list_keep is not None:
+                print(f"   🔄 获取详情: {vid} ...")
+                real_title, page_logo, live, author, desc = fetch_video_page_metadata(vid)
+                # 详情里拿到已结束就剔除 (标题再像也是录播); 否则按列表判定保留。
+                if live and live.get("end"):
                     dropped["ended"] += 1
-                elif "未开播" in reason:
-                    dropped["upcoming"] += 1
-                elif "无法验证" in reason:
-                    dropped["unverified"] += 1
-                else:
-                    dropped["temp"] += 1
-                print(f"   🚫 跳过: {vid} | {reason}")
-                time.sleep(1)
-                continue
-            print(f"   ⏱ 状态: {reason}")
+                    print(f"   🚫 跳过: {vid} | 已结束的直播(已变录播)")
+                    time.sleep(1)
+                    continue
+                reason = list_keep
+                if not real_title:
+                    real_title = list_title or name
+                print(f"   ⏱ 状态: {reason}")
+                logo_url = resolve_logo(ch, icon_files, page_logo)
+            else:
+                print(f"   🔄 获取详情: {vid} ...")
+                # 标题和 tvg-logo 均优先从视频网页读取；同一页顺带验直播状态、取详情。
+                real_title, page_logo, live, author, desc = fetch_video_page_metadata(vid)
+                keep, reason = judge_live(live, real_title or list_title or name)
+                if not keep:
+                    if "已结束" in reason:
+                        dropped["ended"] += 1
+                    elif "未开播" in reason:
+                        dropped["upcoming"] += 1
+                    elif "无法验证" in reason:
+                        dropped["unverified"] += 1
+                    else:
+                        dropped["temp"] += 1
+                    print(f"   🚫 跳过: {vid} | {reason}")
+                    time.sleep(1)
+                    continue
+                print(f"   ⏱ 状态: {reason}")
 
-            if not real_title:
-                real_title = name
+                if not real_title:
+                    real_title = list_title or name
 
-            logo_url = resolve_logo(ch, icon_files, page_logo)
+                logo_url = resolve_logo(ch, icon_files, page_logo)
 
             output.append({
                 "name": name,
