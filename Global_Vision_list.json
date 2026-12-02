@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-02 15:43:52",
-  "count": 64,
+  "update_time": "2026-12-02 15:56:29",
+  "count": 73,
   "data": [
     {
       "name": "凤凰资讯",
@@ -304,6 +304,18 @@
     },
     {
       "name": "新唐人亞太台",
+      "title": "【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026",
+      "group": "综合",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/ukM2QVn0RJE/hqdefault.jpg",
+      "author": "新唐人電視台",
+      "desc": "",
+      "id": "ukM2QVn0RJE",
+      "logo": "https://i.ytimg.com/vi/ukM2QVn0RJE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ukM2QVn0RJE"
+    },
+    {
+      "name": "新唐人亞太台",
       "title": "【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026",
       "group": "综合",
       "tvg-id": "",
@@ -316,7 +328,7 @@
     },
     {
       "name": "大愛電視HD",
-      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)",
+      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
@@ -328,7 +340,7 @@
     },
     {
       "name": "大愛電視HD",
-      "title": "大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)",
+      "title": "大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
@@ -769,6 +781,102 @@
       "id": "tRsQsTMvPNg",
       "logo": "https://i.ytimg.com/vi/tRsQsTMvPNg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=tRsQsTMvPNg"
+    },
+    {
+      "name": "ANNnewsCH",
+      "title": "【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/coYw-eVU0Ks/hqdefault.jpg",
+      "author": "ANNnewsCH",
+      "desc": "",
+      "id": "coYw-eVU0Ks",
+      "logo": "https://i.ytimg.com/vi/coYw-eVU0Ks/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=coYw-eVU0Ks"
+    },
+    {
+      "name": "日テレNEWS",
+      "title": "【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/t9kwjZBLI-A/hqdefault.jpg",
+      "author": "日テレNEWS",
+      "desc": "",
+      "id": "t9kwjZBLI-A",
+      "logo": "https://i.ytimg.com/vi/t9kwjZBLI-A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t9kwjZBLI-A"
+    },
+    {
+      "name": "TBS NEWS DIG",
+      "title": "【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/Anr15FA9OCI/hqdefault.jpg",
+      "author": "TBS NEWS DIG Powered by JNN",
+      "desc": "",
+      "id": "Anr15FA9OCI",
+      "logo": "https://i.ytimg.com/vi/Anr15FA9OCI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Anr15FA9OCI"
+    },
+    {
+      "name": "ウェザーニュース",
+      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/oYMinxFlLoo/hqdefault.jpg",
+      "author": "ウェザーニュース",
+      "desc": "",
+      "id": "oYMinxFlLoo",
+      "logo": "https://i.ytimg.com/vi/oYMinxFlLoo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oYMinxFlLoo"
+    },
+    {
+      "name": "ウェザーニュース",
+      "title": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/JWo8TOjo1m4/hqdefault.jpg",
+      "author": "ウェザーニュース",
+      "desc": "",
+      "id": "JWo8TOjo1m4",
+      "logo": "https://i.ytimg.com/vi/JWo8TOjo1m4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JWo8TOjo1m4"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "LIVE STREAMING 24 JAM CNN INDONESIA",
+      "group": "东南亚",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/jWfQVN-XKSg/hqdefault.jpg",
+      "author": "CNN Indonesia",
+      "desc": "",
+      "id": "jWfQVN-XKSg",
+      "logo": "https://i.ytimg.com/vi/jWfQVN-XKSg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jWfQVN-XKSg"
+    },
+    {
+      "name": "iNews",
+      "title": "🔴LIVE STREAMING INEWS TV 24 JAM",
+      "group": "东南亚",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/YFqTvI7dSc0/hqdefault.jpg",
+      "author": "Official iNews",
+      "desc": "",
+      "id": "YFqTvI7dSc0",
+      "logo": "https://i.ytimg.com/vi/YFqTvI7dSc0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YFqTvI7dSc0"
+    },
+    {
+      "name": "KompasTV",
+      "title": "LIVE STREAMING 24 JAM KOMPASTV",
+      "group": "东南亚",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg",
+      "author": "KOMPASTV",
+      "desc": "",
+      "id": "DOOrIxw5xOw",
+      "logo": "https://i.ytimg.com/vi/DOOrIxw5xOw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DOOrIxw5xOw"
     }
   ]
 }

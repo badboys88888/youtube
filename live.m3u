@@ -49,11 +49,13 @@ http://www.diffn.xyz:28000/live/eA6Aczd3FZM/index.m3u8
 http://www.diffn.xyz:28000/live/5n0y6b0Q25o/index.m3u8
 #EXTINF:-1 tvg-id="【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW" group-title="综合",【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW
 http://www.diffn.xyz:28000/live/fMbq8IaIDxk/index.m3u8
+#EXTINF:-1 tvg-id="【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026" group-title="综合",【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026
+http://www.diffn.xyz:28000/live/ukM2QVn0RJE/index.m3u8
 #EXTINF:-1 tvg-id="【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026" group-title="综合",【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026
 http://www.diffn.xyz:28000/live/IhMETQF5zd4/index.m3u8
-#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (28集)
+#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)
 http://www.diffn.xyz:28000/live/pM-1ytfQhos/index.m3u8
-#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：好戲成雙_幸福的青鳥 (36集)
+#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)
 http://www.diffn.xyz:28000/live/QDxRJP-wfeI/index.m3u8
 #EXTINF:-1 tvg-id="Watch Sky News live" group-title="国际新闻",Watch Sky News live
 http://www.diffn.xyz:28000/live/53SxFKpbKDE/index.m3u8
@@ -127,3 +129,19 @@ http://www.diffn.xyz:28000/live/aZyD6EPl6KU/index.m3u8
 http://www.diffn.xyz:28000/live/q9bM12ucTIY/index.m3u8
 #EXTINF:-1 tvg-id="Claude FM 🎵 music for thinking and building" group-title="音乐",Claude FM 🎵 music for thinking and building
 http://www.diffn.xyz:28000/live/tRsQsTMvPNg/index.m3u8
+#EXTINF:-1 tvg-id="【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）" group-title="日韩新闻",【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）
+http://www.diffn.xyz:28000/live/coYw-eVU0Ks/index.m3u8
+#EXTINF:-1 tvg-id="【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）" group-title="日韩新闻",【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）
+http://www.diffn.xyz:28000/live/t9kwjZBLI-A/index.m3u8
+#EXTINF:-1 tvg-id="【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG" group-title="日韩新闻",【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG
+http://www.diffn.xyz:28000/live/Anr15FA9OCI/index.m3u8
+#EXTINF:-1 tvg-id="【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉" group-title="日韩新闻",【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉
+http://www.diffn.xyz:28000/live/oYMinxFlLoo/index.m3u8
+#EXTINF:-1 tvg-id="【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live" group-title="日韩新闻",【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live
+http://www.diffn.xyz:28000/live/JWo8TOjo1m4/index.m3u8
+#EXTINF:-1 tvg-id="LIVE STREAMING 24 JAM CNN INDONESIA" group-title="东南亚",LIVE STREAMING 24 JAM CNN INDONESIA
+http://www.diffn.xyz:28000/live/jWfQVN-XKSg/index.m3u8
+#EXTINF:-1 tvg-id="🔴LIVE STREAMING INEWS TV 24 JAM" group-title="东南亚",🔴LIVE STREAMING INEWS TV 24 JAM
+http://www.diffn.xyz:28000/live/YFqTvI7dSc0/index.m3u8
+#EXTINF:-1 tvg-id="LIVE STREAMING 24 JAM KOMPASTV" group-title="东南亚",LIVE STREAMING 24 JAM KOMPASTV
+http://www.diffn.xyz:28000/live/DOOrIxw5xOw/index.m3u8
