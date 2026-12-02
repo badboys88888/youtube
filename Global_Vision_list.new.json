@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-02 14:45:06",
-  "count": 59,
+  "update_time": "2026-12-02 15:07:15",
+  "count": 58,
   "data": [
     {
       "name": "凤凰资讯",
@@ -649,18 +649,6 @@
       "id": "ppgTP8xQQsM",
       "logo": "https://i.ytimg.com/vi/ppgTP8xQQsM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ppgTP8xQQsM"
-    },
-    {
-      "name": "CBC News",
-      "title": "LIVE: Latest breaking news and analysis | CBC News Live",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
-      "author": "CBC News",
-      "desc": "",
-      "id": "5vfaDsMhCF4",
-      "logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5vfaDsMhCF4"
     },
     {
       "name": "연합뉴스TV",
