@@ -245,16 +245,49 @@ def fetch_metadata_oembed(vid):
         return None
 
 
+def fetch_live_details_from_page(vid):
+    """只取视频页的 liveBroadcastDetails (是否在播/开播时间/结束时间)。
+
+    yt-dlp 被拦时 oEmbed 只能给标题/封面/频道, 给不了直播状态; 标题无
+    24 小时标记的国际台 (Sky News / Al Jazeera / DW / 大愛) 只能靠开播时长
+    认, 没有这段就只能当"无法验证"剔掉。播放页 HTML 里的 liveBroadcastDetails
+    带开播时间, 能兜住这条路。页面被拦/无该字段时返回 None, 调用方退回原结果。"""
+    url = f"https://www.youtube.com/watch?v={vid}"
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/120.0.0.0 Safari/537.36"
+        )
+    }
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as response:
+            page = response.read().decode("utf-8", errors="ignore")
+        return parse_live_details(page)
+    except Exception as e:
+        print(f"   ⚠️ 网页直播状态获取失败: {e}")
+        return None
+
+
 def fetch_video_page_metadata(vid):
     """取视频的标题、封面、直播状态和详情, 返回 (title, logo, live, author, desc)。
-    主力 yt-dlp (见上), oEmbed 兜底 (Actions 上已证实能通), 网页抓取最后兜底
-    (本地等不被拦的网络下可用)。"""
+    主力 yt-dlp (见上), oEmbed 兜底标题/封面 (Actions 上已证实能通), 网页
+    补直播状态 (liveBroadcastDetails), 网页全量抓取最后兜底。
+    关键: yt-dlp 被拦时不能直接返回 oEmbed 的结果——oEmbed 的 live 是 None,
+    标题无 24 小时标记的台会被 judge_live 当"无法验证"剔掉; 必须先读一次
+    网页拿 liveBroadcastDetails, 拿到开播时间才能走"开播满 48 小时"那条路。
+    网页也被拦时退回 oEmbed 的结果 (行为与原来一致, 只丢无标记的台)。"""
     got = fetch_metadata_ytdlp(vid)
     if got:
         return got
-    got = fetch_metadata_oembed(vid)
-    if got:
-        return got
+    got_oembed = fetch_metadata_oembed(vid)
+    if got_oembed:
+        title, logo, _live, author, desc = got_oembed
+        live = fetch_live_details_from_page(vid)
+        if live is not None:
+            return title, logo, live, author, desc
+        return got_oembed
     url = f"https://www.youtube.com/watch?v={vid}"
     headers = {
         "User-Agent": (
