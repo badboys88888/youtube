@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://192.168.6.15:5678/t.xml.gz"
-#EXTINF:-1 tvg-id="【鳳凰衛視#24小時直播間 】習近平和彭麗媛同金正恩夫婦茶敘｜特朗普：美國在太空中測試武器｜俄羅斯“勇士”飛行表演隊飛抵珠海將亮相航展｜24-hour live news｜24小时直播间#鳳凰衛視" group-title="新闻",【鳳凰衛視#24小時直播間 】習近平和彭麗媛同金正恩夫婦茶敘｜特朗普：美國在太空中測試武器｜俄羅斯“勇士”飛行表演隊飛抵珠海將亮相航展｜24-hour live news｜24小时直播间#鳳凰衛視
+#EXTINF:-1 tvg-id="【鳳凰衛視#24小時直播間 】珠海航展開幕 八一飛行表演隊長空翱翔｜艾森科特宣佈組建以色列聯合政府｜烏總統：未獲特朗普邀請出席美G20峰會｜24-hour live news｜24小时直播间#鳳凰衛視" group-title="新闻",【鳳凰衛視#24小時直播間 】珠海航展開幕 八一飛行表演隊長空翱翔｜艾森科特宣佈組建以色列聯合政府｜烏總統：未獲特朗普邀請出席美G20峰會｜24-hour live news｜24小时直播间#鳳凰衛視
 http://www.diffn.xyz:28000/live/Ry--eMIjYLQ/index.m3u8
 #EXTINF:-1 tvg-id="【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv" group-title="新闻",【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv
 http://www.diffn.xyz:28000/live/vr3XyVCR4T0/index.m3u8
@@ -11,15 +11,17 @@ http://www.diffn.xyz:28000/live/w87VGpgd90U/index.m3u8
 http://www.diffn.xyz:28000/live/LT2UpPGZsAA/index.m3u8
 #EXTINF:-1 tvg-id="【ON AIR】TVBS 56頻道 24小時LIVE直播│대만 TVBS 24시간 생방송│TVBS 24時間ライブ配信中" group-title="新闻",【ON AIR】TVBS 56頻道 24小時LIVE直播│대만 TVBS 24시간 생방송│TVBS 24時間ライブ配信中
 http://www.diffn.xyz:28000/live/o_-hSMgpAzs/index.m3u8
-#EXTINF:-1 tvg-id="🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台" group-title="新闻",🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台
+#EXTINF:-1 tvg-id="🔴12/07【LIVE】TVBS NEWS午間整點新聞 重點直播 Taiwan News 20261207" group-title="新闻",🔴12/07【LIVE】TVBS NEWS午間整點新聞 重點直播 Taiwan News 20261207
+http://www.diffn.xyz:28000/live/M4dBypDDxRg/index.m3u8
+#EXTINF:-1 tvg-id="🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台" group-title="新闻",🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台
 http://www.diffn.xyz:28000/live/m_dhMSvUCIc/index.m3u8
 #EXTINF:-1 tvg-id="【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송" group-title="新闻",【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송
 http://www.diffn.xyz:28000/live/2mCSYvcfhtc/index.m3u8
-#EXTINF:-1 tvg-id="【黃仁勳12小時聽證會】EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송" group-title="财经",【黃仁勳12小時聽證會】EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송
+#EXTINF:-1 tvg-id="EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송" group-title="财经",EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송
 http://www.diffn.xyz:28000/live/1I2iq41Akmo/index.m3u8
 #EXTINF:-1 tvg-id="【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송" group-title="财经",【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송
 http://www.diffn.xyz:28000/live/AEBeWMM1atA/index.m3u8
-#EXTINF:-1 tvg-id="【黃仁勳12小時聽證會】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송" group-title="新闻",【黃仁勳12小時聽證會】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송
+#EXTINF:-1 tvg-id="🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송" group-title="新闻",🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송
 http://www.diffn.xyz:28000/live/V1p33hqPrUk/index.m3u8
 #EXTINF:-1 tvg-id="EBC 東森新聞 51 頻道 24小時線上直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송" group-title="新闻",EBC 東森新聞 51 頻道 24小時線上直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송
 http://www.diffn.xyz:28000/live/E0zhe2gkXBs/index.m3u8
@@ -49,13 +51,9 @@ http://www.diffn.xyz:28000/live/eA6Aczd3FZM/index.m3u8
 http://www.diffn.xyz:28000/live/5n0y6b0Q25o/index.m3u8
 #EXTINF:-1 tvg-id="【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW" group-title="综合",【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW
 http://www.diffn.xyz:28000/live/fMbq8IaIDxk/index.m3u8
-#EXTINF:-1 tvg-id="【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026" group-title="综合",【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026
-http://www.diffn.xyz:28000/live/ukM2QVn0RJE/index.m3u8
-#EXTINF:-1 tvg-id="【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026" group-title="综合",【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026
-http://www.diffn.xyz:28000/live/IhMETQF5zd4/index.m3u8
-#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)
+#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (30集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (30集)
 http://www.diffn.xyz:28000/live/pM-1ytfQhos/index.m3u8
-#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)
+#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：大愛劇_幸福的起點 (30集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：大愛劇_幸福的起點 (30集)
 http://www.diffn.xyz:28000/live/QDxRJP-wfeI/index.m3u8
 #EXTINF:-1 tvg-id="Watch Sky News live" group-title="国际新闻",Watch Sky News live
 http://www.diffn.xyz:28000/live/53SxFKpbKDE/index.m3u8
@@ -87,16 +85,12 @@ http://www.diffn.xyz:28000/live/LuKwFajn37U/index.m3u8
 http://www.diffn.xyz:28000/live/OlUMDZchivQ/index.m3u8
 #EXTINF:-1 tvg-id="Bloomberg Business News Live" group-title="国际新闻",Bloomberg Business News Live
 http://www.diffn.xyz:28000/live/QB5BNdBFujE/index.m3u8
-#EXTINF:-1 tvg-id="LIVE: Breaking News and Top Stories on CBS News 24/7" group-title="国际新闻",LIVE: Breaking News and Top Stories on CBS News 24/7
-http://www.diffn.xyz:28000/live/nOGXnVL1Y_w/index.m3u8
 #EXTINF:-1 tvg-id="LIVE: Watch TRT World" group-title="国际新闻",LIVE: Watch TRT World
 http://www.diffn.xyz:28000/live/inJSphFFhaw/index.m3u8
 #EXTINF:-1 tvg-id="United Nations - LIVE" group-title="国际新闻",United Nations - LIVE
 http://www.diffn.xyz:28000/live/vYRfQo6JMxc/index.m3u8
 #EXTINF:-1 tvg-id="DW News livestream | Headline news from around the world" group-title="国际新闻",DW News livestream | Headline news from around the world
 http://www.diffn.xyz:28000/live/LuKwFajn37U/index.m3u8
-#EXTINF:-1 tvg-id="LIVE: ABC News Live - Wednesday, December 2" group-title="国际新闻",LIVE: ABC News Live - Wednesday, December 2
-http://www.diffn.xyz:28000/live/YhjgOZJg9G4/index.m3u8
 #EXTINF:-1 tvg-id="LIVE: ABC News Live - 24/7 news, context and analysis" group-title="国际新闻",LIVE: ABC News Live - 24/7 news, context and analysis
 http://www.diffn.xyz:28000/live/KQhNZQ_Uag8/index.m3u8
 #EXTINF:-1 tvg-id="Watch BBC News" group-title="国际新闻",Watch BBC News
@@ -107,7 +101,7 @@ http://www.diffn.xyz:28000/live/IimtbuqYIE8/index.m3u8
 http://www.diffn.xyz:28000/live/X-7LAkvfA5s/index.m3u8
 #EXTINF:-1 tvg-id="WION LIVE News | World Latest English News | International News | Top English News | Live" group-title="国际新闻",WION LIVE News | World Latest English News | International News | Top English News | Live
 http://www.diffn.xyz:28000/live/vfszY1JYbMc/index.m3u8
-#EXTINF:-1 tvg-id="BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE" group-title="国际新闻",BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE
+#EXTINF:-1 tvg-id="NDTV LIVE: PM Modi's Madurai Visit | Congress | Delimitation Row | Women's Quota | Riyadh Attack" group-title="国际新闻",NDTV LIVE: PM Modi's Madurai Visit | Congress | Delimitation Row | Women's Quota | Riyadh Attack
 http://www.diffn.xyz:28000/live/tBcPXpg3Tbg/index.m3u8
 #EXTINF:-1 tvg-id="قناة الجزيرة - البث الحي" group-title="国际新闻",قناة الجزيرة - البث الحي
 http://www.diffn.xyz:28000/live/FelGGahCbS8/index.m3u8
@@ -117,7 +111,7 @@ http://www.diffn.xyz:28000/live/N8xxOD0nT1Y/index.m3u8
 http://www.diffn.xyz:28000/live/bNyUyrR0PHo/index.m3u8
 #EXTINF:-1 tvg-id="البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live" group-title="国际新闻",البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live
 http://www.diffn.xyz:28000/live/ppgTP8xQQsM/index.m3u8
-#EXTINF:-1 tvg-id="LIVE: Latest breaking news and analysis for December 2 | CBC News Live" group-title="国际新闻",LIVE: Latest breaking news and analysis for December 2 | CBC News Live
+#EXTINF:-1 tvg-id="LIVE: Latest breaking news and analysis | CBC News Live" group-title="国际新闻",LIVE: Latest breaking news and analysis | CBC News Live
 http://www.diffn.xyz:28000/live/5vfaDsMhCF4/index.m3u8
 #EXTINF:-1 tvg-id="[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)" group-title="日韩新闻",[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)
 http://www.diffn.xyz:28000/live/6QZ_qc75ihU/index.m3u8
@@ -135,10 +129,8 @@ http://www.diffn.xyz:28000/live/coYw-eVU0Ks/index.m3u8
 http://www.diffn.xyz:28000/live/t9kwjZBLI-A/index.m3u8
 #EXTINF:-1 tvg-id="【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG" group-title="日韩新闻",【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG
 http://www.diffn.xyz:28000/live/Anr15FA9OCI/index.m3u8
-#EXTINF:-1 tvg-id="【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉" group-title="日韩新闻",【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉
-http://www.diffn.xyz:28000/live/oYMinxFlLoo/index.m3u8
 #EXTINF:-1 tvg-id="【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live" group-title="日韩新闻",【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live
-http://www.diffn.xyz:28000/live/JWo8TOjo1m4/index.m3u8
+http://www.diffn.xyz:28000/live/p6bIzyHOCXU/index.m3u8
 #EXTINF:-1 tvg-id="LIVE STREAMING 24 JAM CNN INDONESIA" group-title="东南亚",LIVE STREAMING 24 JAM CNN INDONESIA
 http://www.diffn.xyz:28000/live/jWfQVN-XKSg/index.m3u8
 #EXTINF:-1 tvg-id="🔴LIVE STREAMING INEWS TV 24 JAM" group-title="东南亚",🔴LIVE STREAMING INEWS TV 24 JAM

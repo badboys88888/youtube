@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-02 15:56:29",
-  "count": 73,
+  "update_time": "2026-12-07 05:16:11",
+  "count": 69,
   "data": [
     {
       "name": "凤凰资讯",
-      "title": "【鳳凰衛視#24小時直播間 】習近平和彭麗媛同金正恩夫婦茶敘｜特朗普：美國在太空中測試武器｜俄羅斯“勇士”飛行表演隊飛抵珠海將亮相航展｜24-hour live news｜24小时直播间#鳳凰衛視",
+      "title": "【鳳凰衛視#24小時直播間 】珠海航展開幕 八一飛行表演隊長空翱翔｜艾森科特宣佈組建以色列聯合政府｜烏總統：未獲特朗普邀請出席美G20峰會｜24-hour live news｜24小时直播间#鳳凰衛視",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/Ry--eMIjYLQ/hqdefault.jpg",
@@ -76,7 +76,19 @@
     },
     {
       "name": "TVBS新聞台",
-      "title": "🔴LIVE：【股神巴菲特辭世】TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
+      "title": "🔴12/07【LIVE】TVBS NEWS午間整點新聞 重點直播 Taiwan News 20261207",
+      "group": "新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/M4dBypDDxRg/hqdefault.jpg",
+      "author": "TVBS NEWS",
+      "desc": "",
+      "id": "M4dBypDDxRg",
+      "logo": "https://i.ytimg.com/vi/M4dBypDDxRg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=M4dBypDDxRg"
+    },
+    {
+      "name": "TVBS新聞台",
+      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/m_dhMSvUCIc/hqdefault.jpg",
@@ -100,7 +112,7 @@
     },
     {
       "name": "東森財經新聞台",
-      "title": "【黃仁勳12小時聽證會】EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송",
+      "title": "EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송",
       "group": "财经",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/1I2iq41Akmo/hqdefault.jpg",
@@ -124,7 +136,7 @@
     },
     {
       "name": "東森新聞台",
-      "title": "【黃仁勳12小時聽證會】🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
+      "title": "🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/V1p33hqPrUk/hqdefault.jpg",
@@ -303,32 +315,8 @@
       "url": "https://www.youtube.com/watch?v=fMbq8IaIDxk"
     },
     {
-      "name": "新唐人亞太台",
-      "title": "【直播】梅拉尼婭參與「送玩具給孩子」慈善活動｜#新唐人電視台 12/2/2026",
-      "group": "综合",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/ukM2QVn0RJE/hqdefault.jpg",
-      "author": "新唐人電視台",
-      "desc": "",
-      "id": "ukM2QVn0RJE",
-      "logo": "https://i.ytimg.com/vi/ukM2QVn0RJE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ukM2QVn0RJE"
-    },
-    {
-      "name": "新唐人亞太台",
-      "title": "【直播】輝達法務長提特在國會接受眾院質詢！｜#新唐人電視台 12/2/2026",
-      "group": "综合",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
-      "author": "新唐人電視台",
-      "desc": "",
-      "id": "IhMETQF5zd4",
-      "logo": "https://i.ytimg.com/vi/IhMETQF5zd4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=IhMETQF5zd4"
-    },
-    {
       "name": "大愛電視HD",
-      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛醫生館 (6937集)",
+      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛劇_幸福的起點 (30集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
@@ -340,7 +328,7 @@
     },
     {
       "name": "大愛電視HD",
-      "title": "大愛二臺HD Live 全球直播  | 現正播映：真善美故事館 (254集)",
+      "title": "大愛二臺HD Live 全球直播  | 現正播映：大愛劇_幸福的起點 (30集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
@@ -531,18 +519,6 @@
       "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
     },
     {
-      "name": "CBS News",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg",
-      "author": "CBS News",
-      "desc": "",
-      "id": "nOGXnVL1Y_w",
-      "logo": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nOGXnVL1Y_w"
-    },
-    {
       "name": "TRT World",
       "title": "LIVE: Watch TRT World",
       "group": "国际新闻",
@@ -577,18 +553,6 @@
       "id": "LuKwFajn37U",
       "logo": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
-    },
-    {
-      "name": "ABC News",
-      "title": "LIVE: ABC News Live - Wednesday, December 2",
-      "group": "国际新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
-      "author": "ABC News",
-      "desc": "",
-      "id": "YhjgOZJg9G4",
-      "logo": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YhjgOZJg9G4"
     },
     {
       "name": "ABC News",
@@ -652,7 +616,7 @@
     },
     {
       "name": "NDTV 24x7",
-      "title": "BREAKING NEWS LIVE | Delimitation Bill | Parliament Live | Rajya Sabha Live | PM Modi | NDTV LIVE",
+      "title": "NDTV LIVE: PM Modi's Madurai Visit | Congress | Delimitation Row | Women's Quota | Riyadh Attack",
       "group": "国际新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/tBcPXpg3Tbg/hqdefault.jpg",
@@ -712,7 +676,7 @@
     },
     {
       "name": "CBC News",
-      "title": "LIVE: Latest breaking news and analysis for December 2 | CBC News Live",
+      "title": "LIVE: Latest breaking news and analysis | CBC News Live",
       "group": "国际新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
@@ -820,27 +784,15 @@
     },
     {
       "name": "ウェザーニュース",
-      "title": "【ライブ】最新天気ニュース・地震情報 2026年12月2日(水)23:00〜／〈ウェザーニュースLiVE〉",
-      "group": "日韩新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/oYMinxFlLoo/hqdefault.jpg",
-      "author": "ウェザーニュース",
-      "desc": "",
-      "id": "oYMinxFlLoo",
-      "logo": "https://i.ytimg.com/vi/oYMinxFlLoo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oYMinxFlLoo"
-    },
-    {
-      "name": "ウェザーニュース",
       "title": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
       "group": "日韩新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/JWo8TOjo1m4/hqdefault.jpg",
+      "tvg-logo": "https://i.ytimg.com/vi/p6bIzyHOCXU/hqdefault.jpg",
       "author": "ウェザーニュース",
       "desc": "",
-      "id": "JWo8TOjo1m4",
-      "logo": "https://i.ytimg.com/vi/JWo8TOjo1m4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JWo8TOjo1m4"
+      "id": "p6bIzyHOCXU",
+      "logo": "https://i.ytimg.com/vi/p6bIzyHOCXU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=p6bIzyHOCXU"
     },
     {
       "name": "CNN Indonesia",
