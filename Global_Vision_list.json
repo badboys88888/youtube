@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-14 11:39:19",
-  "count": 69,
+  "update_time": "2026-12-21 03:11:31",
+  "count": 70,
   "data": [
     {
       "name": "凤凰资讯",
-      "title": "【鳳凰衛視#24小時直播間 】習近平會見德國總理默茨 冀中德繼續走好互利共贏之路｜特朗普：相信歐洲領導人會尊重普京｜伊朗：襲科威特美軍基地｜24-hour live news｜24小时直播间#鳳凰衛視",
+      "title": "【鳳凰衛視#24小時直播間 】法國外長到訪以色列 冀“重啟”兩國關係｜克里米亞大橋三天兩遭烏克蘭襲｜巴印就印方打死巴人員事件互召外交官｜24-hour live news｜24小时直播间#鳳凰衛視",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/Ry--eMIjYLQ/hqdefault.jpg",
@@ -76,19 +76,7 @@
     },
     {
       "name": "TVBS新聞台",
-      "title": "🔴12/14【LIVE】TVBS NEWS晚間整點新聞 重點直播 Taiwan News  20261214",
-      "group": "新闻",
-      "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/fcMgOkMdDFc/hqdefault.jpg",
-      "author": "TVBS NEWS",
-      "desc": "",
-      "id": "fcMgOkMdDFc",
-      "logo": "https://i.ytimg.com/vi/fcMgOkMdDFc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=fcMgOkMdDFc"
-    },
-    {
-      "name": "TVBS新聞台",
-      "title": "🔴LIVE：TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
+      "title": "🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台",
       "group": "新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/m_dhMSvUCIc/hqdefault.jpg",
@@ -316,7 +304,7 @@
     },
     {
       "name": "大愛電視HD",
-      "title": "大愛一臺HD Live 全球直播 | 現正播映：大愛夜安新聞-3 LIVE",
+      "title": "大愛一臺HD Live 全球直播 | 現正播映：立德路2號 (29集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/pM-1ytfQhos/hqdefault.jpg",
@@ -328,7 +316,7 @@
     },
     {
       "name": "大愛電視HD",
-      "title": "大愛二臺HD Live 全球直播  | 現正播映：大愛夜安新聞-3 LIVE",
+      "title": "大愛二臺HD Live 全球直播  | 現正播映：立德路2號 (29集)",
       "group": "综合",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/QDxRJP-wfeI/hqdefault.jpg",
@@ -508,7 +496,7 @@
     },
     {
       "name": "Bloomberg Business News",
-      "title": "Bloomberg Business News Live",
+      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
       "group": "国际新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg",
@@ -556,15 +544,15 @@
     },
     {
       "name": "ABC News",
-      "title": "LIVE: ABC News Live - Monday, December 14",
+      "title": "LIVE: ABC News Live - Sunday, December 20",
       "group": "国际新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/BbQ48z3rkxw/hqdefault.jpg",
+      "tvg-logo": "https://i.ytimg.com/vi/qUvncs30-Hs/hqdefault.jpg",
       "author": "ABC News",
       "desc": "",
-      "id": "BbQ48z3rkxw",
-      "logo": "https://i.ytimg.com/vi/BbQ48z3rkxw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BbQ48z3rkxw"
+      "id": "qUvncs30-Hs",
+      "logo": "https://i.ytimg.com/vi/qUvncs30-Hs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qUvncs30-Hs"
     },
     {
       "name": "ABC News",
@@ -604,6 +592,18 @@
     },
     {
       "name": "WION",
+      "title": "Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION Live",
+      "group": "国际新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/Qt7A0r8Fj18/hqdefault.jpg",
+      "author": "WION",
+      "desc": "",
+      "id": "Qt7A0r8Fj18",
+      "logo": "https://i.ytimg.com/vi/Qt7A0r8Fj18/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Qt7A0r8Fj18"
+    },
+    {
+      "name": "WION",
       "title": "WION LIVE News | Latest News Updates From Across The World | English News | Top International News",
       "group": "国际新闻",
       "tvg-id": "",
@@ -628,7 +628,7 @@
     },
     {
       "name": "NDTV 24x7",
-      "title": "NDTV Live: Indigo Crisis | India-US Trade Talks | PM Modi In Miami | G20 | Rahul Gandhi | Trump",
+      "title": "NDTV Live: Parliament Winter Session | PM Modi | Sonia Gandhi FIR | Congress | Asansol Mine Rescue",
       "group": "国际新闻",
       "tvg-id": "",
       "tvg-logo": "https://i.ytimg.com/vi/tBcPXpg3Tbg/hqdefault.jpg",
@@ -687,16 +687,28 @@
       "url": "https://www.youtube.com/watch?v=ppgTP8xQQsM"
     },
     {
-      "name": "CBC News",
-      "title": "LIVE: Latest breaking news and analysis | CBC News Live",
-      "group": "国际新闻",
+      "name": "연합뉴스TV",
+      "title": "[🔴생중계] 국회 법사위 전체회의…'조희대 탄핵' 관련 현안질의 LIVE / 연합뉴스TV(YonhapnewsTV)",
+      "group": "日韩新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
-      "author": "CBC News",
+      "tvg-logo": "https://i.ytimg.com/vi/vHCTb-vvDhM/hqdefault.jpg",
+      "author": "연합뉴스TV",
       "desc": "",
-      "id": "5vfaDsMhCF4",
-      "logo": "https://i.ytimg.com/vi/5vfaDsMhCF4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5vfaDsMhCF4"
+      "id": "vHCTb-vvDhM",
+      "logo": "https://i.ytimg.com/vi/vHCTb-vvDhM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vHCTb-vvDhM"
+    },
+    {
+      "name": "연합뉴스TV",
+      "title": "[🔴생중계] 고공 시위에 도로 마비…이 시각 서강대교 LIVE / 연합뉴스TV(YonhapnewsTV)",
+      "group": "日韩新闻",
+      "tvg-id": "",
+      "tvg-logo": "https://i.ytimg.com/vi/P8cS-8OVKFY/hqdefault.jpg",
+      "author": "연합뉴스TV",
+      "desc": "",
+      "id": "P8cS-8OVKFY",
+      "logo": "https://i.ytimg.com/vi/P8cS-8OVKFY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=P8cS-8OVKFY"
     },
     {
       "name": "연합뉴스TV",
@@ -799,12 +811,12 @@
       "title": "【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live",
       "group": "日韩新闻",
       "tvg-id": "",
-      "tvg-logo": "https://i.ytimg.com/vi/FYmXvLDbza0/hqdefault.jpg",
+      "tvg-logo": "https://i.ytimg.com/vi/4cVfyf3byr8/hqdefault.jpg",
       "author": "ウェザーニュース",
       "desc": "",
-      "id": "FYmXvLDbza0",
-      "logo": "https://i.ytimg.com/vi/FYmXvLDbza0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FYmXvLDbza0"
+      "id": "4cVfyf3byr8",
+      "logo": "https://i.ytimg.com/vi/4cVfyf3byr8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4cVfyf3byr8"
     },
     {
       "name": "CNN Indonesia",
