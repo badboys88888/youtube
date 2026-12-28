@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://192.168.6.15:5678/t.xml.gz"
-#EXTINF:-1 tvg-id="【鳳凰衛視#24小時直播間 】法國外長到訪以色列 冀“重啟”兩國關係｜克里米亞大橋三天兩遭烏克蘭襲｜巴印就印方打死巴人員事件互召外交官｜24-hour live news｜24小时直播间#鳳凰衛視" group-title="新闻",【鳳凰衛視#24小時直播間 】法國外長到訪以色列 冀“重啟”兩國關係｜克里米亞大橋三天兩遭烏克蘭襲｜巴印就印方打死巴人員事件互召外交官｜24-hour live news｜24小时直播间#鳳凰衛視
+#EXTINF:-1 tvg-id="【鳳凰衛視#24小時直播間 】特朗普：不會簽署出口管制法案｜古巴國家主席強調美國軍事侵略無正當理由｜塞爾維亞總統候選人薩伊契奇作勝選講話｜24-hour live news｜24小时直播间#鳳凰衛視" group-title="新闻",【鳳凰衛視#24小時直播間 】特朗普：不會簽署出口管制法案｜古巴國家主席強調美國軍事侵略無正當理由｜塞爾維亞總統候選人薩伊契奇作勝選講話｜24-hour live news｜24小时直播间#鳳凰衛視
 http://www.diffn.xyz:28000/live/Ry--eMIjYLQ/index.m3u8
 #EXTINF:-1 tvg-id="【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv" group-title="新闻",【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv
 http://www.diffn.xyz:28000/live/vr3XyVCR4T0/index.m3u8
@@ -49,9 +49,9 @@ http://www.diffn.xyz:28000/live/eA6Aczd3FZM/index.m3u8
 http://www.diffn.xyz:28000/live/5n0y6b0Q25o/index.m3u8
 #EXTINF:-1 tvg-id="【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW" group-title="综合",【正在直播：CCTV中文国际（美洲）】全球新闻热点、时事点评、深度报道、纪录片、电视剧等 | LIVE NOW
 http://www.diffn.xyz:28000/live/fMbq8IaIDxk/index.m3u8
-#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：立德路2號 (29集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：立德路2號 (29集)
+#EXTINF:-1 tvg-id="大愛一臺HD Live 全球直播 | 現正播映：人間菩提 (10486集)" group-title="综合",大愛一臺HD Live 全球直播 | 現正播映：人間菩提 (10486集)
 http://www.diffn.xyz:28000/live/pM-1ytfQhos/index.m3u8
-#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：立德路2號 (29集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：立德路2號 (29集)
+#EXTINF:-1 tvg-id="大愛二臺HD Live 全球直播  | 現正播映：高僧傳 (1663集)" group-title="综合",大愛二臺HD Live 全球直播  | 現正播映：高僧傳 (1663集)
 http://www.diffn.xyz:28000/live/QDxRJP-wfeI/index.m3u8
 #EXTINF:-1 tvg-id="Watch Sky News live" group-title="国际新闻",Watch Sky News live
 http://www.diffn.xyz:28000/live/53SxFKpbKDE/index.m3u8
@@ -81,7 +81,7 @@ http://www.diffn.xyz:28000/live/ztmY_cCtUl0/index.m3u8
 http://www.diffn.xyz:28000/live/LuKwFajn37U/index.m3u8
 #EXTINF:-1 tvg-id="Bloomberg Originals LIVE | News, Documentaries & More" group-title="国际新闻",Bloomberg Originals LIVE | News, Documentaries & More
 http://www.diffn.xyz:28000/live/OlUMDZchivQ/index.m3u8
-#EXTINF:-1 tvg-id="Howard Lutnick Hearing | Bloomberg Business News Live" group-title="国际新闻",Howard Lutnick Hearing | Bloomberg Business News Live
+#EXTINF:-1 tvg-id="Bloomberg Business News Live" group-title="国际新闻",Bloomberg Business News Live
 http://www.diffn.xyz:28000/live/QB5BNdBFujE/index.m3u8
 #EXTINF:-1 tvg-id="LIVE: Watch TRT World" group-title="国际新闻",LIVE: Watch TRT World
 http://www.diffn.xyz:28000/live/inJSphFFhaw/index.m3u8
@@ -89,21 +89,19 @@ http://www.diffn.xyz:28000/live/inJSphFFhaw/index.m3u8
 http://www.diffn.xyz:28000/live/vYRfQo6JMxc/index.m3u8
 #EXTINF:-1 tvg-id="DW News livestream | Headline news from around the world" group-title="国际新闻",DW News livestream | Headline news from around the world
 http://www.diffn.xyz:28000/live/LuKwFajn37U/index.m3u8
-#EXTINF:-1 tvg-id="LIVE: ABC News Live - Sunday, December 20" group-title="国际新闻",LIVE: ABC News Live - Sunday, December 20
-http://www.diffn.xyz:28000/live/qUvncs30-Hs/index.m3u8
 #EXTINF:-1 tvg-id="LIVE: ABC News Live - 24/7 news, context and analysis" group-title="国际新闻",LIVE: ABC News Live - 24/7 news, context and analysis
 http://www.diffn.xyz:28000/live/KQhNZQ_Uag8/index.m3u8
 #EXTINF:-1 tvg-id="Watch BBC News" group-title="国际新闻",Watch BBC News
 http://www.diffn.xyz:28000/live/-NabWfv-VdA/index.m3u8
 #EXTINF:-1 tvg-id="LIVE: NHK WORLD-JAPAN News" group-title="国际新闻",LIVE: NHK WORLD-JAPAN News
 http://www.diffn.xyz:28000/live/IimtbuqYIE8/index.m3u8
-#EXTINF:-1 tvg-id="Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION Live" group-title="国际新闻",Iran War LIVE: 8 Oil Tankers Hit in 24 Hours as Middle East Shipping Crisis Deepens | WION Live
-http://www.diffn.xyz:28000/live/Qt7A0r8Fj18/index.m3u8
+#EXTINF:-1 tvg-id="Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border" group-title="国际新闻",Sheikh Hasina's Homecoming LIVE: WION Ground Reports From Bangladesh Border
+http://www.diffn.xyz:28000/live/aYV7d8Jev_Y/index.m3u8
 #EXTINF:-1 tvg-id="WION LIVE News | Latest News Updates From Across The World | English News | Top International News" group-title="国际新闻",WION LIVE News | Latest News Updates From Across The World | English News | Top International News
 http://www.diffn.xyz:28000/live/X-7LAkvfA5s/index.m3u8
 #EXTINF:-1 tvg-id="WION LIVE News | World Latest English News | International News | Top English News | Live" group-title="国际新闻",WION LIVE News | World Latest English News | International News | Top English News | Live
 http://www.diffn.xyz:28000/live/vfszY1JYbMc/index.m3u8
-#EXTINF:-1 tvg-id="NDTV Live: Parliament Winter Session | PM Modi | Sonia Gandhi FIR | Congress | Asansol Mine Rescue" group-title="国际新闻",NDTV Live: Parliament Winter Session | PM Modi | Sonia Gandhi FIR | Congress | Asansol Mine Rescue
+#EXTINF:-1 tvg-id="NDTV LIVE: Sheikh Hasina Bangladesh Return | Awami League | UP Elections | PM Modi | Rahul Gandhi" group-title="国际新闻",NDTV LIVE: Sheikh Hasina Bangladesh Return | Awami League | UP Elections | PM Modi | Rahul Gandhi
 http://www.diffn.xyz:28000/live/tBcPXpg3Tbg/index.m3u8
 #EXTINF:-1 tvg-id="قناة الجزيرة - البث الحي" group-title="国际新闻",قناة الجزيرة - البث الحي
 http://www.diffn.xyz:28000/live/FelGGahCbS8/index.m3u8
@@ -113,11 +111,7 @@ http://www.diffn.xyz:28000/live/N8xxOD0nT1Y/index.m3u8
 http://www.diffn.xyz:28000/live/bNyUyrR0PHo/index.m3u8
 #EXTINF:-1 tvg-id="البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live" group-title="国际新闻",البث المباشر لقناة سكاي نيوز عربية - Sky News Arabia Live
 http://www.diffn.xyz:28000/live/ppgTP8xQQsM/index.m3u8
-#EXTINF:-1 tvg-id="[🔴생중계] 국회 법사위 전체회의…'조희대 탄핵' 관련 현안질의 LIVE / 연합뉴스TV(YonhapnewsTV)" group-title="日韩新闻",[🔴생중계] 국회 법사위 전체회의…'조희대 탄핵' 관련 현안질의 LIVE / 연합뉴스TV(YonhapnewsTV)
-http://www.diffn.xyz:28000/live/vHCTb-vvDhM/index.m3u8
-#EXTINF:-1 tvg-id="[🔴생중계] 고공 시위에 도로 마비…이 시각 서강대교 LIVE / 연합뉴스TV(YonhapnewsTV)" group-title="日韩新闻",[🔴생중계] 고공 시위에 도로 마비…이 시각 서강대교 LIVE / 연합뉴스TV(YonhapnewsTV)
-http://www.diffn.xyz:28000/live/P8cS-8OVKFY/index.m3u8
-#EXTINF:-1 tvg-id="[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)" group-title="日韩新闻",[생방송] 24시간 현장을 전합니다 / 연합뉴스TV  (YonhapnewsTV)
+#EXTINF:-1 tvg-id="[생방송] 24시간 현장을 전합니다｜대한민국 뉴스의 시작, 뉴스 그대로의 뉴스 / 연합뉴스TV  (YonhapnewsTV)" group-title="日韩新闻",[생방송] 24시간 현장을 전합니다｜대한민국 뉴스의 시작, 뉴스 그대로의 뉴스 / 연합뉴스TV  (YonhapnewsTV)
 http://www.diffn.xyz:28000/live/6QZ_qc75ihU/index.m3u8
 #EXTINF:-1 tvg-id="KBS KOREA On-Air" group-title="日韩新闻",KBS KOREA On-Air
 http://www.diffn.xyz:28000/live/OxQQsIvJTTU/index.m3u8
@@ -129,12 +123,14 @@ http://www.diffn.xyz:28000/live/q9bM12ucTIY/index.m3u8
 http://www.diffn.xyz:28000/live/tRsQsTMvPNg/index.m3u8
 #EXTINF:-1 tvg-id="【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）" group-title="日韩新闻",【ライブ】日本の最新ニュースを24時間ライブ配信｜テレ朝NEWS24（Japan News LIVE）
 http://www.diffn.xyz:28000/live/coYw-eVU0Ks/index.m3u8
+#EXTINF:-1 tvg-id="【リプレイ】関文科相辞任をうけて　高市首相 コメント──政治ニュースライブ （日テレNEWS LIVE）" group-title="日韩新闻",【リプレイ】関文科相辞任をうけて　高市首相 コメント──政治ニュースライブ （日テレNEWS LIVE）
+http://www.diffn.xyz:28000/live/P01rzU_IcDw/index.m3u8
 #EXTINF:-1 tvg-id="【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）" group-title="日韩新闻",【24H NEWS LIVE】 最新ニュース ライブ配信中 ──24H LATEST NEWS LIVE NOW from JAPAN, Tokyo, NIPPON TV（日テレNEWS LIVE）
 http://www.diffn.xyz:28000/live/t9kwjZBLI-A/index.m3u8
 #EXTINF:-1 tvg-id="【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG" group-title="日韩新闻",【24h LIVE】最新ニュースをライブ配信中！ |  TBS NEWS DIG
 http://www.diffn.xyz:28000/live/Anr15FA9OCI/index.m3u8
 #EXTINF:-1 tvg-id="【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live" group-title="日韩新闻",【地震ライブ】緊急地震速報 24時間リアルタイム配信中 ウェザーニュース／Earthquake Alert Japan Live
-http://www.diffn.xyz:28000/live/4cVfyf3byr8/index.m3u8
+http://www.diffn.xyz:28000/live/HVee9EiCtDI/index.m3u8
 #EXTINF:-1 tvg-id="LIVE STREAMING 24 JAM CNN INDONESIA" group-title="东南亚",LIVE STREAMING 24 JAM CNN INDONESIA
 http://www.diffn.xyz:28000/live/jWfQVN-XKSg/index.m3u8
 #EXTINF:-1 tvg-id="LIVE STREAMING 24 JAM KOMPASTV" group-title="东南亚",LIVE STREAMING 24 JAM KOMPASTV
